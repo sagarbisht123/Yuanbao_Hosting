@@ -1,0 +1,17 @@
+{
+  "request_id": "r-5d6380",
+  "created_at": "2026-12-05T11:32:52",
+  "query": "首都 🙂",
+  "prompt_name": null,
+  "n_documents": 1,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 0,
+      "relevance_score": 0.9811668992042542,
+      "document": "北京是中国的首都 🙂"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "request_id": "r-89e07b",
+  "created_at": "2026-12-05T12:09:07",
+  "query": "How can Python be used to build and evaluate machine learning models, including data preprocessing, model training, hyperparameter tuning, and performance evaluation?",
+  "prompt_name": "web_search",
+  "n_documents": 102,
+  "top_n": 1,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 0,
+      "relevance_score": 0.9999501705169678,
+      "document": "Python is widely used for developing machine learning applications because of libraries such as Scikit-learn, TensorFlow, and PyTorch. A typical workflow begins with loading a dataset using Pandas, handling missing values, encoding categorical variables, and scaling numerical features. The processed data is divided into training and testing sets. Models such as random forests, logistic regression, and support vector machines are then trained. Their performance is evaluated using metrics such as accuracy, precision, recall, F1-score, and confusion matrices. Hyperparameter tuning with GridSearchCV or RandomizedSearchCV can improve model performance."
+    }
+  ]
+}

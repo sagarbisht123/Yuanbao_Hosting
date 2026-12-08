@@ -1,0 +1,611 @@
+{
+  "request_id": "r-245351",
+  "created_at": "2026-12-06T04:54:40",
+  "query": "capital city question number 0",
+  "prompt_name": null,
+  "n_documents": 100,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 8,
+      "relevance_score": 0.10970578342676163,
+      "document": "capital city group model result factor level change factor order result market factor level design signal model stage range design signal design output data source factor system factor order record range report signal level input model value process method process change energy group result group range source value factor factor value stage range record output result signal range design design model input report level system group range energy range system report level process design level change energy result factor group input model field input stage change source method design system process method field data system method source output market group"
+    },
+    {
+      "rank": 2,
+      "index": 32,
+      "relevance_score": 0.10669060051441193,
+      "document": "capital city input source market record order field energy range output signal stage output data order source signal record output system stage market model input process signal factor energy stage change system output output process data market signal data signal value record method input input factor system design stage design design input order order signal field order value data order input output field value source group level field market input report system group range energy energy field value energy range record market record factor market design result output factor source stage signal source level stage report method stage change market"
+    },
+    {
+      "rank": 3,
+      "index": 40,
+      "relevance_score": 0.09401018172502518,
+      "document": "capital city method value value stage range record design system signal input energy group level field stage system process range order output value report source group energy record change result data input factor range range signal system report market report model input result field model order output group field change source energy method report model factor system change input group order record order system report energy level factor range group output group level model data model signal source design factor source design group design stage level input source change system design factor design level field input result source field factor"
+    },
+    {
+      "rank": 4,
+      "index": 48,
+      "relevance_score": 0.07807816565036774,
+      "document": "capital city design output energy field signal factor report source order data energy order stage market system range order system factor result report model market design result record method level range record output factor input record method output level range change record source field record source method group system report group range level source factor order order field result value input report value energy report model method output output value market value field input process input stage factor value process data output data group order model order order process market result result market report design signal signal process process source"
+    },
+    {
+      "rank": 5,
+      "index": 56,
+      "relevance_score": 0.06853749603033066,
+      "document": "capital city level change level field source energy output data range market market stage source method change field level order process record market group method group output method range range process market level record group model group factor record order system process group record market process change report market field field system system system level order range process output field system input order stage method output level method report order source energy range input level record system market energy energy level process record group model result source range method signal method energy field order stage group value change range range"
+    },
+    {
+      "rank": 6,
+      "index": 16,
+      "relevance_score": 0.06754669547080994,
+      "document": "capital city process report value range model factor design source method method factor signal energy record model level system input system method report source source factor design design field source group data market range signal market result market group method record system source input output result data model market signal signal system model report group process field change input data record system record source result design method factor field result energy result source level output data value result result input group design group order data order output data change group order group design source value signal market model model change"
+    },
+    {
+      "rank": 7,
+      "index": 80,
+      "relevance_score": 0.06656918674707413,
+      "document": "capital city source data system method energy change report level result energy system order source method stage system data energy value order range energy result stage energy order record level design source output group model output input stage method method data signal market level market method stage group level record output level method source input process group model factor report design value field field report method signal design output range design range group energy factor report change range record process order report energy input level market process system data model field group group stage change factor design record output process"
+    },
+    {
+      "rank": 8,
+      "index": 88,
+      "relevance_score": 0.06278920918703079,
+      "document": "capital city factor report source data signal field output source field field range market energy source market method energy market process design value level value design field change market order change source method result design market model level factor level factor energy system input report output level report system energy field output level process factor order signal order source signal order energy order source report record system data process energy output group design design factor process factor record design stage record record group signal signal result record record model method record order design method design level result factor market source"
+    },
+    {
+      "rank": 9,
+      "index": 0,
+      "relevance_score": 0.05921025574207306,
+      "document": "capital city source factor data method output input source level input signal market report output result level result process energy method change group energy result level process order model field record input change process signal factor record energy design report change input range output method data change system model order source group field design system energy input record stage order record group model report market stage stage result change range model model record output input process level change level group process change record change report energy change market level range model energy source record market stage level value report value"
+    },
+    {
+      "rank": 10,
+      "index": 96,
+      "relevance_score": 0.05665242671966553,
+      "document": "capital city value source level energy field method system order signal process market signal field record output group record group energy stage order order output stage method system output value record group output order report energy method signal stage source signal change source record record field factor source level stage design change group process method model record range result change input change model method report value process method record change system record output system result signal input process energy stage source field stage method data system energy signal change market field method record system output energy system market source stage"
+    },
+    {
+      "rank": 11,
+      "index": 24,
+      "relevance_score": 0.05582314357161522,
+      "document": "capital city range stage signal input factor system range order system change source range stage factor stage method input input result stage range level signal design input energy result output field model report level output design field process data result record data record energy value range source field report factor input report value source data record field output report order record value output change group energy market factor result design group energy input field market report energy range data stage input energy record change order report system data data result stage range field energy stage field field process output factor"
+    },
+    {
+      "rank": 12,
+      "index": 64,
+      "relevance_score": 0.05033063143491745,
+      "document": "capital city order record report process level level report process stage factor change value record report factor range stage method output signal source model market input range field process value design process output method method system source source report system energy value data factor factor record factor order source data method input field market market system model data result energy change stage value order record factor result output level input stage design model method result energy report stage result system group system range method level order output system source range energy design value data value design system output source signal"
+    },
+    {
+      "rank": 13,
+      "index": 72,
+      "relevance_score": 0.037892427295446396,
+      "document": "capital city system change data market report value energy value range value range report system output data output input input source method design range record energy energy change design design process value market field design order design data range input input method factor stage data data order order record source input stage energy market system change design report market record report group result level change change group value factor energy process group method source report model energy signal source result field factor change input process method factor signal signal source signal factor field method system report range signal report model"
+    },
+    {
+      "rank": 14,
+      "index": 4,
+      "relevance_score": 8.888084994396195e-05,
+      "document": "roman history record energy data data method value result market level signal source change result level process input order stage data level value output order model level source record level factor process process change input input record record process input process group input factor data level record order field result value design market source design model model model report order stage data source system process source change output level range input market group field report factor model signal stage method market value factor report signal process model group system output range field report process input source method report design data"
+    },
+    {
+      "rank": 15,
+      "index": 84,
+      "relevance_score": 8.750300185056403e-05,
+      "document": "roman history level design source model group input energy design record market signal factor process order process field system result change market signal stage system model change process field level factor source level record input data stage method group record factor record data model model data record market result order data level market method energy order stage design output record change report report result energy range source group result model method order order order source record field record level design factor record design report design system design factor result record model result stage output result input level market data range"
+    },
+    {
+      "rank": 16,
+      "index": 68,
+      "relevance_score": 6.205049430718645e-05,
+      "document": "roman history factor data value method level change level field factor market system design input model input level order range field change signal input energy model design level report factor range signal range design result group input signal model method design market report market result field output level design model value order system change market order field group change range change input method value system design factor signal level factor data group data data stage factor design model data source input energy report process method system value input energy data model system method result range value report stage design stage"
+    },
+    {
+      "rank": 17,
+      "index": 15,
+      "relevance_score": 5.920916373725049e-05,
+      "document": "tax deadline source energy factor value system result market data range result record system order input field field method order energy report model change factor method value output value model field design value market process output design change energy source factor method level level system factor group method method change output change record record report group factor result system output result field group market source signal range data change factor design energy stage system signal output value field report design signal design group input system order order stage market stage method value factor model market range stage order group range"
+    },
+    {
+      "rank": 18,
+      "index": 31,
+      "relevance_score": 5.738759500673041e-05,
+      "document": "tax deadline system data energy source result change order group level factor source change data order range change result change result design report market value model market input level method method report source field system design data output model system design level result result output result process record system order record result record market model model signal report method range record field input input change output model model record range source source change input change factor output model stage result design source output record result model result result data source design market process field model output method market level signal"
+    },
+    {
+      "rank": 19,
+      "index": 71,
+      "relevance_score": 5.738759500673041e-05,
+      "document": "tax deadline record factor order value range field result field range result factor change design signal record process system group result group signal record field report process group level signal energy data process group range design change design energy stage system range input model stage model report report design energy report signal signal system level group method field system record energy data signal value factor model order field factor change group result field range input change field design record system signal system model range input group system stage output data field process source process factor result input market market level"
+    },
+    {
+      "rank": 20,
+      "index": 36,
+      "relevance_score": 5.5622065701754764e-05,
+      "document": "roman history output field report system result stage range input model energy method design level source record order order field group level field model energy process input signal energy energy design model stage result factor stage system input level result output design signal order field result process output record record field order model signal report report level output group factor design order order source source data result range model level design field result output report energy input signal result market result market factor method order report process value result range change factor value data level input market model field signal"
+    },
+    {
+      "rank": 21,
+      "index": 2,
+      "relevance_score": 5.3075080359121785e-05,
+      "document": "photosynthesis data output range data energy process group source report method signal order input market value group field report data field value value record output method process energy range field value system input field factor market output level design signal source field method result change group system range order model record order data change method result stage input signal energy level field signal market design energy result group level source order factor design model system energy report group record value stage stage design range source group field market factor data source group market factor field group data value range model"
+    },
+    {
+      "rank": 22,
+      "index": 92,
+      "relevance_score": 5.3075080359121785e-05,
+      "document": "roman history report data output energy energy factor market group input result factor energy output output field model value market value record energy value energy factor signal design energy factor field factor level report source factor market factor output group stage order range model system field field market input output data record record record input design group market level market output model data model group level value method order stage field model process market report data level factor method model output energy data system order result field stage model factor result group market order energy signal model report stage input"
+    },
+    {
+      "rank": 23,
+      "index": 13,
+      "relevance_score": 5.225226777838543e-05,
+      "document": "sourdough bread report record level source data report data record order order stage record range field order field field stage method signal field value level system signal market change data order design result signal system input design data system stage data system stage design record model data signal field factor result report range factor result signal level value design record order order factor source system factor method change change order field group range data market process factor source value system output result energy field output order group result model record stage value stage system value order field change value group"
+    },
+    {
+      "rank": 24,
+      "index": 20,
+      "relevance_score": 5.144220995134674e-05,
+      "document": "roman history order report signal result result process energy signal value system factor market source range model design group group field model factor change order change result value result report value stage system output result input signal energy order level group record field process factor method value record design output record change group result source order order change level stage source signal source input output level factor factor process field result result system market energy design group output process group design group report energy design energy output process method group order energy value source model data system process signal order"
+    },
+    {
+      "rank": 25,
+      "index": 69,
+      "relevance_score": 5.144220995134674e-05,
+      "document": "sourdough bread system data range input record result design model data field energy data data design stage source method system input method process change result model signal order record design output design report change field energy energy report change output level output stage value value signal model process level factor factor output method output result process signal source process value data factor change system market method field order market order record stage system data data system stage record process design order design group model level method range data process factor stage method method market energy order field order process result"
+    },
+    {
+      "rank": 26,
+      "index": 98,
+      "relevance_score": 4.985958003089763e-05,
+      "document": "photosynthesis input factor market design input process report field data signal source method signal output energy record result record result process order signal model method signal source process record market result source output level method signal value market data process report input model record stage method range value factor design report change output change range value input group result input input change order signal field energy field output group data report value model group record source input source energy output source data market record result value method design group value market value range process energy order signal energy energy stage"
+    },
+    {
+      "rank": 27,
+      "index": 42,
+      "relevance_score": 4.9086618673754856e-05,
+      "document": "photosynthesis design model market result system order change result process model group model energy field process report process input factor model process input group range output order value change process result signal order factor output result model design output data order change stage process order source signal output record change group market change source level stage market group model result energy source signal order level signal output signal system system system result method order field group report design result value process input order input field result method method result data value field signal order record report design process output input"
+    },
+    {
+      "rank": 28,
+      "index": 45,
+      "relevance_score": 4.9086618673754856e-05,
+      "document": "sourdough bread stage process value energy range design result input record range group result input method input record group output order stage data signal output method source change design energy process level result output result result model record report data system input input model market output data result design range market result market method model level signal result range signal data record process process energy field process level field level market signal value system field input source source design report model factor method input factor field input source result factor report factor design report method model result range record signal"
+    },
+    {
+      "rank": 29,
+      "index": 7,
+      "relevance_score": 4.832564081880264e-05,
+      "document": "tax deadline process result factor market factor model process factor model process factor result order system range factor field factor system input record order method model signal model process signal group system signal signal value system stage signal model energy result report system report field field order process order system level signal group system energy stage result value range process input signal group method result system report signal record input level level change design record value market model process change market level value source result result stage record output stage stage value level signal factor field data result energy system"
+    },
+    {
+      "rank": 30,
+      "index": 12,
+      "relevance_score": 4.757645365316421e-05,
+      "document": "roman history stage report level order field system order change output factor data process source design method process order market signal stage field group group change field level stage order stage model output level field record stage signal design input level market value result system change output record signal market design system result source result value output model result report input market group report stage order result stage source signal energy market result design input process energy system output energy signal input range level system stage change design value field input order input change record group model method result energy"
+    },
+    {
+      "rank": 31,
+      "index": 50,
+      "relevance_score": 4.757645365316421e-05,
+      "document": "photosynthesis value model factor output range change design result factor record result group change signal market value model model stage process report input group design report system source record method signal market method range output order data level range factor stage order order input system output energy order source group record report market signal level value value order group method report process signal order source result level method group energy value source system field model value source factor model model field market stage change model report record order range change group energy process value value energy market energy data range"
+    },
+    {
+      "rank": 32,
+      "index": 66,
+      "relevance_score": 4.611274925991893e-05,
+      "document": "photosynthesis order system output model field factor field process market group factor range model order process order range design result source order value factor change data signal factor method level result model design market range change record energy report change field field field data stage range order order design output factor result change change data order report level change report method data output signal group order level source result data report energy level report range level system data factor factor change group system group value field process signal factor stage method source output signal market result order model record report"
+    },
+    {
+      "rank": 33,
+      "index": 90,
+      "relevance_score": 4.611274925991893e-05,
+      "document": "photosynthesis range range process factor field group design input model data range field group factor stage method result market input range model design signal group factor change level input input range record market level model process process model stage group factor range model market range design system change value result field factor change field record value group record value stage input source value process signal value range process group result record data group process level level method value market field report source input group change system method design source market process level signal change change source level level model range"
+    },
+    {
+      "rank": 34,
+      "index": 79,
+      "relevance_score": 4.539786823443137e-05,
+      "document": "tax deadline group result group source signal order output change report group report signal stage energy input design data factor energy field range data change record report record value system record input model change energy source level market change value stage field system input process group group report range level market level level system group energy signal method field model system energy system range data result model data method level order model model model stage market energy data design record record energy energy range system change field energy order input order source level energy system stage signal signal record value"
+    },
+    {
+      "rank": 35,
+      "index": 82,
+      "relevance_score": 4.539786823443137e-05,
+      "document": "photosynthesis system change order result market energy level field value value market input data design input energy level change stage field group field signal process report stage result result method output input level range level report record report result range input value output stage factor source method report signal design level range field result group factor source range factor order report energy data method market output order data field input market data factor energy energy value system system energy method value model data method record system group level source process source factor order record report group stage value energy range"
+    },
+    {
+      "rank": 36,
+      "index": 87,
+      "relevance_score": 4.469407213036902e-05,
+      "document": "tax deadline order energy output change system stage value system market range method level energy energy value output energy source record process value process change result input result system energy data level report process method method range input stage method field energy change factor range level range stage energy change factor process factor source report process order signal design design design market stage field order system output field model system group factor signal report group report record factor process data order input factor level method source energy method source market result design result system model value data record energy signal"
+    },
+    {
+      "rank": 37,
+      "index": 76,
+      "relevance_score": 4.400118632474914e-05,
+      "document": "roman history range value input design level design output result value market model field stage output field group value range data process output signal record factor signal stage process factor order input order energy market output model market energy group market range level system record change input process field field change order level process energy signal data market value level field value record input stage source record design group change system signal record market range report range factor market order market record factor factor input report value input data report data input system value process value output report field order"
+    },
+    {
+      "rank": 38,
+      "index": 25,
+      "relevance_score": 4.331903619458899e-05,
+      "document": "python sorting level field record input field report value signal change signal group range source range field record range model result stage process result source range group change report signal group data system source report model factor market market factor change report design system field result output design input level source change change model model energy order input system report factor energy signal level model order system stage energy system market output signal result range method process market range method stage source source order output record stage market method model data result record design market market input model output input"
+    },
+    {
+      "rank": 39,
+      "index": 39,
+      "relevance_score": 4.331903619458899e-05,
+      "document": "tax deadline level method output process change field field record system result system model record record range report stage signal field market range method change value range source system process system process record order report level change process output level model process change energy level order data stage process field value range value value range method group value range group market system change source system process process level model design source report method order source stage range design energy output change signal value factor design system market factor energy stage level signal output record input design order range order group"
+    },
+    {
+      "rank": 40,
+      "index": 14,
+      "relevance_score": 4.2647468944778666e-05,
+      "document": "car engines energy process energy design range group result energy energy data method record order order source system design data input model signal level field result range stage output signal value order source record method input source system level output level change input data change market change method field data range source order process source signal input data system method order data method field field market group level field report output output record source method report process market record stage market field order change field signal value result record order system market data market result signal signal level design level"
+    },
+    {
+      "rank": 41,
+      "index": 37,
+      "relevance_score": 4.2647468944778666e-05,
+      "document": "sourdough bread process input stage output data system group field market model range method order market method group change source value stage design process field market order output value input design design stage system stage result group energy field result design result market energy value model process method process method energy range market method market factor data group model result range data signal record method design factor source system level design stage report model market order result stage output report range record system method factor market output change result group record group market design change source report level process range"
+    },
+    {
+      "rank": 42,
+      "index": 63,
+      "relevance_score": 4.2647468944778666e-05,
+      "document": "tax deadline data data signal design field field process energy group order system design output design process market change data report market market factor method process process value process result change stage stage input energy method source report data output output input model stage result source group field range model stage stage process result factor field input factor method energy report change data change group field source result group input order market result data level source market input field range energy order factor record design change stage model level change output stage record order level stage output factor method level"
+    },
+    {
+      "rank": 43,
+      "index": 38,
+      "relevance_score": 4.1986306314356625e-05,
+      "document": "car engines method stage design method level model signal result range system source design range data design level output energy factor range energy market order output report value system method process source group method report input input method output source result energy input method value group system report record method group group process field system factor level record energy order report record factor result design process stage signal order input range value field signal factor factor factor signal market process model change range result process system output group source design input stage source design order process factor data field level"
+    },
+    {
+      "rank": 44,
+      "index": 51,
+      "relevance_score": 4.1986306314356625e-05,
+      "document": "flu symptoms report change data input model system design data energy report value input field report output level market order market model result signal change system energy record design level change stage market level system market factor signal model record method signal process level market result signal data order system design energy source system factor stage factor market range level system value group market range change model design system field data model result source source energy value order stage design change process system data source source level value source system field record design factor output report output signal energy stage"
+    },
+    {
+      "rank": 45,
+      "index": 55,
+      "relevance_score": 4.1986306314356625e-05,
+      "document": "tax deadline source energy system change process record system factor result model result data field change level report design signal stage market model stage field factor record design design group design level system model range method design source report value order range system value system value market field data model signal data field stage stage input method level market signal order design change record design group input energy output data stage result order report stage process result process data energy change model market order energy factor range design range source system order energy design output design record group output report"
+    },
+    {
+      "rank": 46,
+      "index": 21,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "sourdough bread process field range signal market group method field input stage value change change model output value system design value output factor energy field report range group field source method system market result source value range market data source model design market source record stage output range data input energy process method output input change design source input method value stage change signal value level energy result range model model input source market factor change model method input stage process level result signal process result field data field result market change report system data source change group energy input"
+    },
+    {
+      "rank": 47,
+      "index": 44,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "roman history energy system field report energy order input factor source value result field factor source range order order design order report method model group value market system level order value process result method value source method output design factor record change order factor input range process method energy record method method order level source energy output system input design output output report factor method order design factor order data system factor change model method group system system input field source change signal change input output range change order order group input market value market system energy signal report level"
+    },
+    {
+      "rank": 48,
+      "index": 47,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "tax deadline range field model record output factor level range data result signal value input stage stage model result range factor process signal stage process record result report stage energy change record field input record market design input output field method level system energy field energy value method report output change group process level range value process data range output output change energy market change order field source factor record energy record stage record input result output order order system order input result system model change system result process data record level field report model field data stage order value"
+    },
+    {
+      "rank": 49,
+      "index": 52,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "roman history factor input output design data report record range order value market report report data report process level record record order level result value market order factor method data source process market input value source stage factor source result change design range energy group signal data design energy output stage report output source input stage market order model change process result value level system record process result energy design output energy value change factor method system signal result data output report group range field energy method factor data stage market method report record field process group method input signal"
+    },
+    {
+      "rank": 50,
+      "index": 60,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "roman history result method order design market change report result source market field order input signal field input energy group result system order energy source field factor signal level result level input method source group energy stage range report group value input range data order order factor report output level group factor process level method value result report level result value signal report market market value data process result method market level level value data method market signal process factor method record group energy change output design method process change change data system record order factor energy input record field"
+    },
+    {
+      "rank": 51,
+      "index": 74,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "photosynthesis process signal field range design factor change data source change signal design system signal system market input output energy factor stage field group data level output change report energy change report field process output source process change data method record record data range field order result output market system energy design energy energy factor method input method energy order change field stage level value stage report input order stage stage method signal report market group record result model source report report energy energy report source value input group level energy model order process group level report system data signal"
+    },
+    {
+      "rank": 52,
+      "index": 29,
+      "relevance_score": 4.0694576455280185e-05,
+      "document": "sourdough bread input level range result input level group record signal design energy source source market source group output level field market stage report factor report method output value output result energy output change output design input record method factor level range design output data order report method range group model system report energy process method system report value energy value field signal energy method system field field system system energy value level stage source input order signal signal model market factor process group system value system energy change method signal order report source report record value value input field"
+    },
+    {
+      "rank": 53,
+      "index": 18,
+      "relevance_score": 4.006369272246957e-05,
+      "document": "photosynthesis system signal system value source energy group design system record range change order group input input model data change source method system design output process model record signal process input data result output design level data system source record value change group result value value value design field stage energy record system input design field source data stage stage design level record value stage signal stage value factor range signal market result source market system value market system field source group value result system system record output system data data process market energy result result field source system factor"
+    },
+    {
+      "rank": 54,
+      "index": 41,
+      "relevance_score": 4.006369272246957e-05,
+      "document": "python sorting market order energy level input change signal level factor market design value signal data factor range range level model field stage record stage source system energy record result value input model process value energy data stage design value system design output field factor field factor value level source range level change data value input value process field process input order level order level level source data market method record range model data design group level stage range design level change report source model factor data data model signal system level level data system data energy data result energy"
+    },
+    {
+      "rank": 55,
+      "index": 83,
+      "relevance_score": 4.006369272246957e-05,
+      "document": "flu symptoms record range change order result market process order level range energy process result level change stage design output record field factor market record model signal input system process result result field method method result stage value signal record field output stage stage market data output field report change input signal value source input input report range change source group level stage process output order range factor energy order method record model process result design stage input change value data range value output order input result system stage value report energy data record signal input level record market record"
+    },
+    {
+      "rank": 56,
+      "index": 93,
+      "relevance_score": 4.006369272246957e-05,
+      "document": "sourdough bread output stage output range value range energy signal stage result process level input output field group data source report factor range market result source data change system output stage change market signal system result model output process stage group group value source signal report model factor report group result group stage input energy factor level signal value order order method level group source signal stage stage group report factor field design result source level report value data record field record field energy field data level report input result design data group value change report signal range factor stage"
+    },
+    {
+      "rank": 57,
+      "index": 23,
+      "relevance_score": 3.9442587876692414e-05,
+      "document": "tax deadline model method report order record value process value group signal system stage data system source change system result process energy energy report model order range report system output energy factor model change value stage stage factor source input system factor report source data energy method system market signal group signal record field range design result energy output model method process group process method system group result energy field result source report market field record report factor output output process change process group input process output range input value range change record result factor method source model market output"
+    },
+    {
+      "rank": 58,
+      "index": 34,
+      "relevance_score": 3.9442587876692414e-05,
+      "document": "photosynthesis market source group result market energy output report method level value value market stage result result stage method input level result order energy method report model result field factor value report market system signal change field input field result order method model order group energy group method energy order stage system result report order market field system factor result result input change data output record stage field value range record field range stage design design order method field group report process signal input method signal change market level report level change source model value source process market design process"
+    },
+    {
+      "rank": 59,
+      "index": 99,
+      "relevance_score": 3.9442587876692414e-05,
+      "document": "flu symptoms design energy source record result market output energy range output process source source level record range market field design record source range process result input input range value report order value group process design group design signal result market output value market design change range stage stage change factor input design value data energy output method level output process system input method factor data group method input data change input input market output record design field input factor change method energy data model model stage report report method design design record design change value change source stage stage"
+    },
+    {
+      "rank": 60,
+      "index": 5,
+      "relevance_score": 3.8831109122838825e-05,
+      "document": "sourdough bread result process report range source signal change result process energy input result market source design field factor output input field record input input design field report change energy stage system record group order record record data output result method energy result source market level group group input model model output data model stage result data level system range record value result design range signal output source output output data market model field output energy model order factor report level change energy factor input source energy market stage system field system order value level output market method record model"
+    },
+    {
+      "rank": 61,
+      "index": 97,
+      "relevance_score": 3.7636447814293206e-05,
+      "document": "python sorting field input level result source system report stage factor field model model field level model record group result factor process process report process value report report change signal model output stage field field method group report output report method model report energy group group input stage model market signal system market level field value report system change design group range order group energy design output signal energy stage source order result energy signal output output value input model report input signal input order energy factor method value order system design input method data model energy design order data"
+    },
+    {
+      "rank": 62,
+      "index": 30,
+      "relevance_score": 3.70529705833178e-05,
+      "document": "car engines market output factor market design stage system data factor energy data design design design result output model factor level record design design energy report group data record result record field order method input input energy record method design model range value process output method change group source energy range factor field value energy factor result field field process market process value order input level field order process field factor method method process design signal output change model system data energy system result process factor source input system record design result model group source design market order stage data"
+    },
+    {
+      "rank": 63,
+      "index": 43,
+      "relevance_score": 3.4808123018592596e-05,
+      "document": "flu symptoms design method record report design process energy field group stage signal source process method source change signal data design record stage source data factor change method value method data order method order model record design factor system field method stage design group value method signal output design process value input report market energy market model factor level group field data method system system energy value record value source stage market change report data design change report range change field range market energy record signal signal process system factor signal value input stage order field order design order order"
+    },
+    {
+      "rank": 64,
+      "index": 62,
+      "relevance_score": 3.4808123018592596e-05,
+      "document": "car engines level market model process source input result record stage result stage result data group market data range input change change stage factor stage report energy process record value group level process range range report design input method input report range field value energy report market source signal factor method source value result order energy change input process stage energy signal field market method system level range report source stage level market record system signal data factor order system market design change system order data data factor energy level range record design system change source process factor method order"
+    },
+    {
+      "rank": 65,
+      "index": 70,
+      "relevance_score": 3.426849070820026e-05,
+      "document": "car engines signal signal method signal data model factor level signal method system result input record stage report model factor signal change field model value value design energy stage change model level group output source data design signal report range market market report range output process range report signal energy record record group group energy energy system factor design order process record source factor signal stage result signal source source group change level group group field report report model source report value report data record source design model process energy change energy data signal result value signal range factor record"
+    },
+    {
+      "rank": 66,
+      "index": 19,
+      "relevance_score": 3.373722574906424e-05,
+      "document": "flu symptoms market field record group stage result signal output report change source model result factor market field signal process factor factor stage input source stage source stage design input source market model method method output signal change system energy energy input stage method data energy record source design process change data result group source system factor order source factor process group range energy range value value record input factor value market level output process signal signal result design signal input design output data report method value order market record level source design data level change factor data field factor"
+    },
+    {
+      "rank": 67,
+      "index": 53,
+      "relevance_score": 3.373722574906424e-05,
+      "document": "sourdough bread method group process signal level report record stage stage report report field source process change method field value signal source system change field data change factor field process method group report output level order model process output factor field change signal value result process level order order level value input level stage change market group stage model input report signal factor method record process result range design signal output result model range source input record energy level input result level data factor group model range market value model process source stage level design process factor design market level"
+    },
+    {
+      "rank": 68,
+      "index": 61,
+      "relevance_score": 3.321419353596866e-05,
+      "document": "sourdough bread process factor factor field model market method change signal order result data system result source signal system signal record output market market source change group process process energy change report report record design change source result data model data design signal report factor market group design process factor report record model process order result method stage field order value report source factor report report system output method factor group report output process energy signal design record method output stage input market report market data market field process method factor design process data process record record process energy level"
+    },
+    {
+      "rank": 69,
+      "index": 94,
+      "relevance_score": 3.321419353596866e-05,
+      "document": "car engines value field input output energy result group system energy data source result data report field market source report input system source output change process method range data record input data input result group result group energy signal range record field data model report market field order order system model factor method report process record stage record input change source change report stage source model input input system range report system report stage level energy output value model input energy source source value system data model process input energy process model report source record method data energy design output"
+    },
+    {
+      "rank": 70,
+      "index": 10,
+      "relevance_score": 3.269927037763409e-05,
+      "document": "photosynthesis order stage result market level report process factor range group record source value record factor design field factor result range group result output record result report value range signal source factor input source order stage report range report market group data source data stage design model value signal data order design field value stage energy level energy model group output level signal factor range data design group output field design change order factor market range input method group input report record method data data data value signal system level design system result model factor field stage energy source change"
+    },
+    {
+      "rank": 71,
+      "index": 28,
+      "relevance_score": 3.269927037763409e-05,
+      "document": "roman history result value change method change system value stage order factor group value stage change result market field value order stage output level group order system order range report data factor value source output source report source change output input process result model change system model system order stage order source range field method factor signal field source method order model value market stage order report data data output model group range stage range group field result energy design output level system energy result signal field signal signal level output design group method result system input order report energy"
+    },
+    {
+      "rank": 72,
+      "index": 81,
+      "relevance_score": 3.269927037763409e-05,
+      "document": "python sorting level order input range data level change design change input signal energy input result field change stage design data range market stage stage market stage field data level process source record factor signal result market source range result factor value stage data signal range field range process field record method energy result order group level data report output level method stage model range process change input order record value level output process system report stage signal change value signal record stage level report design output data field source method level source method model design data system market result"
+    },
+    {
+      "rank": 73,
+      "index": 58,
+      "relevance_score": 3.219233258278109e-05,
+      "document": "photosynthesis output report group order process change stage system order change record result group stage market input change input factor value range method value data signal field level order record design method stage source system data field process result energy record market value system data change value market result model result result change value factor source system signal level signal market system stage market system signal signal record model market field field signal signal model factor report signal market method result report output value energy result output process record market market change design energy process energy value signal method range"
+    },
+    {
+      "rank": 74,
+      "index": 95,
+      "relevance_score": 3.219233258278109e-05,
+      "document": "tax deadline input output change order field record design process field record method system method data field data source signal system input market signal value stage order value output energy energy value method field range range result report method value group process field stage result model method range input signal design system result report signal group stage data system method value market data range method signal market process design design source method record source record source signal record report output level field group input order report data data method signal value energy order market input level source stage system result"
+    },
+    {
+      "rank": 75,
+      "index": 85,
+      "relevance_score": 3.1693256460130215e-05,
+      "document": "sourdough bread change result design output source model energy energy stage range design factor change record change stage data system method energy source group result stage stage design energy factor energy output value result field data order stage process market system stage market process model design data report stage result report record factor output factor model signal market model record design source process output record data model data level level group data value process signal signal level value range field factor report design order stage model process factor value input market output range change group output value system group process"
+    },
+    {
+      "rank": 76,
+      "index": 75,
+      "relevance_score": 3.1201914680423215e-05,
+      "document": "flu symptoms range level level input source method stage field change signal output energy process design record source signal process change result energy input energy market source output signal method change result field result model result model method data group design stage design output signal order source change signal order process group order output group market order input system report change factor system factor field factor market change change stage process model record factor change level design report input range value design design field market market level output change input signal process order system record signal range result change method"
+    },
+    {
+      "rank": 77,
+      "index": 49,
+      "relevance_score": 3.071818719035946e-05,
+      "document": "python sorting record market output report energy stage energy market range energy level process result factor process order report group result value group method method field record value range group record change process model source system data report record factor stage record factor market process record model input energy input level stage source group data signal record value model change method range system energy design value result order change market record field order range group model source method range level system source system range process result level record level energy result input range system energy record result factor system level"
+    },
+    {
+      "rank": 78,
+      "index": 78,
+      "relevance_score": 3.071818719035946e-05,
+      "document": "car engines report group range output system method stage data stage record order output method data source signal group report stage report record system energy group process data model stage signal energy order process change source method design report value range range range stage market model output change value group process record market value model group method group factor level report result process field stage design report level method data process result change input method group result model process report energy output stage stage result range report input energy input process signal factor change value system factor design market energy"
+    },
+    {
+      "rank": 79,
+      "index": 91,
+      "relevance_score": 2.977311669383198e-05,
+      "document": "flu symptoms stage level input system stage system process system record factor result level data process process level range level order result factor method signal method factor factor market output level market input factor stage group design value field range level result process market value result method level method process record process system report model market group record output data method energy design input factor process value method field group report stage energy record value data data system report process order field data input model level report output signal group design factor value stage group output group change market value"
+    },
+    {
+      "rank": 80,
+      "index": 35,
+      "relevance_score": 2.93115390377352e-05,
+      "document": "flu symptoms result group range result factor method order change report value order model method range record source output data signal source order order source change result group group change market result design data level energy range output market factor report range report source model process change source process output field range order design value data report stage stage process energy source factor model change report output report report input model report process output result energy report change market output design energy factor energy source design method field input design design energy system signal signal report group design data report"
+    },
+    {
+      "rank": 81,
+      "index": 3,
+      "relevance_score": 2.8857117285951972e-05,
+      "document": "flu symptoms group value range output input change energy system data input record level range data factor report change design model order result system source field factor record system report system group system field output energy process report process energy design report level method group value process input source design model system method range process method result design output design design signal process result method system data data report field method change record signal market data order group energy design input group design range design factor signal change value report source market level system result result method record record signal"
+    },
+    {
+      "rank": 82,
+      "index": 33,
+      "relevance_score": 2.8857117285951972e-05,
+      "document": "python sorting stage energy record energy design result record stage result method change value change group group energy process range input report group value energy signal energy stage group model change input report level source method output report signal factor record order system data report report energy value change range model method output level group input factor record field order group group source data process data record value method energy order change range level change factor input signal stage field model order model design model output system field market output record order energy process market stage system data process order"
+    },
+    {
+      "rank": 83,
+      "index": 77,
+      "relevance_score": 2.8857117285951972e-05,
+      "document": "sourdough bread process factor report output system value source value process factor record output stage field range data process process report output process process change group model energy model system value method range market output result level field level market market energy stage record method result order design input value record field report stage result order energy source input source data market value energy system level process data factor data result report level model field report system market range source factor field input report method group field model group signal input factor record energy system field data process market energy"
+    },
+    {
+      "rank": 84,
+      "index": 89,
+      "relevance_score": 2.8409744118107483e-05,
+      "document": "python sorting process stage method range design result level result method data system stage signal record field design process group range design data method result input report stage record model process method input range level factor order signal market change value model process result source method model change market group level output value group input factor stage signal method method record value method report process level source source record range order process field model change stage value range report market signal method data result system group signal range level field market level group design record value field system market level"
+    },
+    {
+      "rank": 85,
+      "index": 67,
+      "relevance_score": 2.7969301299890503e-05,
+      "document": "flu symptoms data source source method record report output group stage market market market data input stage report method value value range stage data model stage source source factor design system result energy level group level design data market report level input source process energy field group signal model field range signal stage energy market data process signal field range report level level order process system model field energy factor report input report input change field order source output input value result system output range model factor design group record order value model market energy record range energy report group"
+    },
+    {
+      "rank": 86,
+      "index": 6,
+      "relevance_score": 2.7535690605873242e-05,
+      "document": "car engines level factor source source data value design result stage level order record data data input factor result input energy group model field group result signal factor data energy range source range data process input result system data energy energy result design record process group change design signal report source input process data energy group range energy design record design process field group energy level result source level order field process output report data source range signal report range signal design model data data input method system output field market market report stage model design output group output factor"
+    },
+    {
+      "rank": 87,
+      "index": 57,
+      "relevance_score": 2.7535690605873242e-05,
+      "document": "python sorting process model field value change data method signal record signal data source field record value level input data change output level record method energy design record model signal system range energy value signal energy level group method input system range value stage signal stage process design data source range source design energy data record system field system range method report group value range process group order source change data method process result data system method factor output field market level model record input market record method record stage data order output stage range output group system field source"
+    },
+    {
+      "rank": 88,
+      "index": 46,
+      "relevance_score": 2.710879925871268e-05,
+      "document": "car engines record stage value range result group record stage input result process change market energy range order record value model field record value method signal field group process process source record record level record system report field design level design value value change value input stage model group output method group process data source order model source range input field result group result data process result design process source energy process level model market market process report order level source value output range group method record design value design source method value value order model report design output signal"
+    },
+    {
+      "rank": 89,
+      "index": 22,
+      "relevance_score": 2.6688529032981023e-05,
+      "document": "car engines process input change signal record process field system stage stage input level method stage system input signal output record model model level market factor stage order signal source result stage level report order input field signal level source energy result process source signal output input stage design group signal design signal factor method signal source group level process input level process range result signal stage order value record input stage process field source source range output range market energy stage field source output level input stage record output field system model input record source stage factor data market"
+    },
+    {
+      "rank": 90,
+      "index": 27,
+      "relevance_score": 2.6688529032981023e-05,
+      "document": "flu symptoms value group method report output change signal range model factor output change factor process model market range record value level stage design factor field group level data system system design method model field record record change design level data group stage group output result method energy data source factor method market stage method record change input range group process factor signal value output data stage group input source system stage model level process value result range system signal output factor process output stage input level method source factor input group data value group output signal report stage result"
+    },
+    {
+      "rank": 91,
+      "index": 54,
+      "relevance_score": 2.6688529032981023e-05,
+      "document": "car engines market data source order factor output signal stage stage value design design process process change energy result level signal input output stage factor result energy energy value record value field system record result process output record energy stage process order order change process order field input output energy group input level record energy model report data design source method output group record stage market record method order order group model range result data field process range group method record method range system record order record design stage signal order signal signal group source report system source design market"
+    },
+    {
+      "rank": 92,
+      "index": 11,
+      "relevance_score": 2.586742994026281e-05,
+      "document": "flu symptoms range report record energy process energy model record record change range record method system output data report signal model report output signal report report method field order order level level output source method input signal group stage data level change model system range input order range data factor input range range process model model stage process result factor report range energy model factor change source data value stage input stage result method signal record factor process change level energy change report group level range output energy range change design method method stage system process energy group process value"
+    },
+    {
+      "rank": 93,
+      "index": 26,
+      "relevance_score": 2.5466406441410072e-05,
+      "document": "photosynthesis source order system process factor energy field result result system process group factor stage data design method method source process signal level signal energy design report order change change data record output change system value input system design method record result signal process energy change factor model method market process output model market result input data output stage signal process change group report value group field stage source report energy group order range signal value method order signal change report report range record result method change field system model field record level group record data model energy system level"
+    },
+    {
+      "rank": 94,
+      "index": 73,
+      "relevance_score": 2.5466406441410072e-05,
+      "document": "python sorting source factor report market factor stage design design order group design field factor record process system report design level model report level model report value stage market group factor design record level value stage design output input system result input design energy model system level range order method report output change result design field record level result value record source group level signal range input factor value energy range report method factor design factor input data record input record design data record input signal design design range model model order change level design level energy factor record design"
+    },
+    {
+      "rank": 95,
+      "index": 65,
+      "relevance_score": 2.5071596610359848e-05,
+      "document": "python sorting system field range order output stage method source data factor range input value report design process change output process output report design group order change source record method stage order energy data record field method model group energy market value process range system input signal method factor value data group output value value factor order group group order report level energy change market data data stage system market field signal method range order energy level method output record signal result model design range change process order process result value record factor report change method order signal design signal"
+    },
+    {
+      "rank": 96,
+      "index": 17,
+      "relevance_score": 2.4682904040673748e-05,
+      "document": "python sorting report method record group group method method output range result range change result data design market value design output data record model report design range energy stage range output value group record design result input change data change model output record system model process factor energy signal market range record source output signal design process result record system value order result system record energy report data factor design data group level source data energy group value signal model factor data range signal energy energy method field level market range factor value system range method report source model signal"
+    },
+    {
+      "rank": 97,
+      "index": 59,
+      "relevance_score": 2.4300241420860402e-05,
+      "document": "flu symptoms range value source factor signal process record result method value record range model signal signal method field signal result factor report report value market range energy factor field market group stage system signal result system range factor market process data source level energy group report factor system group energy stage source energy input input energy factor source source data level value value record process output energy range value market source stage group result method system range record input signal output stage level market system input group result method report signal system level energy factor order stage system stage"
+    },
+    {
+      "rank": 98,
+      "index": 9,
+      "relevance_score": 2.355261858610902e-05,
+      "document": "python sorting process order method signal level field report energy model data model method level change record process output stage value model factor level level output result market output design report change process factor design change source order method level range signal market design result value process group process source source market range result change field level signal design input order factor report input input group output record input design data range level result order input data energy report system signal input source system output model field model field order field source system signal data process energy system method design"
+    },
+    {
+      "rank": 99,
+      "index": 86,
+      "relevance_score": 2.355261858610902e-05,
+      "document": "car engines result report record market data model output output method result method record factor process order source group system order level change group level factor energy record input group level data system input order result process field data report method stage process design output stage group report output level factor level range order input energy order market factor report report field system group report signal order value level report data change factor factor change record report result level model result data record data result design model output process process order data process result source energy level system range process"
+    },
+    {
+      "rank": 100,
+      "index": 1,
+      "relevance_score": 2.1444948288262822e-05,
+      "document": "python sorting field method input model model field result result data model group change field source group output method output stage report field market factor market method range input field design group signal model record energy process input market design record report stage system order method process group stage signal value record factor data process result group stage data market design change energy field model system process design report energy market process source model signal process data energy system report value group process input report order data field system change factor energy process method model stage model design level signal"
+    }
+  ]
+}

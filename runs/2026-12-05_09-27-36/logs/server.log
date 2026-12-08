@@ -1,0 +1,465 @@
+2026-12-05 09:27:36,263 INFO     uvicorn.error: Started server process [74834]
+2026-12-05 09:27:36,263 INFO     uvicorn.error: Waiting for application startup.
+2026-12-05 09:27:36,267 INFO     activity: SERVER_START  -         run_dir=/home/sagar/workspace/Re-ranker/Re_ranker_hosting/runs/2026-12-05_09-27-36 fake_model=False
+2026-12-05 09:27:36,267 INFO     activity: CONFIG        -         batch_size=8 max_active_requests=3 max_batch_tokens=12288 queue=20 reqs/2000 docs timeouts(queue/request/step)=60/180/60s
+2026-12-05 09:27:36,267 INFO     activity: MODEL_LOADING -         Yuanbao-Search/Yuanbao-Reranker-0.6B 4bit=True
+2026-12-05 09:27:36,269 INFO     uvicorn.error: Application startup complete.
+2026-12-05 09:27:36,270 INFO     uvicorn.error: Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-12-05 09:27:44,843 INFO     model_runner: loading Yuanbao-Search/Yuanbao-Reranker-0.6B (4bit=True)
+2026-12-05 09:27:45,287 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-05 09:27:45,571 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B "HTTP/1.1 200 OK"
+2026-12-05 09:27:45,850 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:27:46,137 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/modules.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fmodules.json=&etag=%2210e32c2ba40f5a0ef481a0c1bcde6cdb8c5e522c%22 "HTTP/1.1 200 OK"
+2026-12-05 09:27:46,412 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:27:46,693 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/config_sentence_transformers.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fconfig_sentence_transformers.json=&etag=%223866020cf22c4d3957e23445990b5d2a60864224%22 "HTTP/1.1 200 OK"
+2026-12-05 09:27:46,695 INFO     sentence_transformers.base.model: Loading CrossEncoder model from Yuanbao-Search/Yuanbao-Reranker-0.6B.
+2026-12-05 09:27:46,977 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:27:47,251 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/README.md?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2FREADME.md=&etag=%224dc36adac11901631352a9388d4ddf61eaf67e23%22 "HTTP/1.1 200 OK"
+2026-12-05 09:27:47,540 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:27:47,814 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/sentence_bert_config.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fsentence_bert_config.json=&etag=%2204f48594eff4162d8dbc1e6e17e4f48e210f952a%22 "HTTP/1.1 200 OK"
+2026-12-05 09:27:48,101 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:27:48,375 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:27:48,641 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/config.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fconfig.json=&etag=%22736c72020ec692b66fea2696848792ddffc9e170%22 "HTTP/1.1 200 OK"
+2026-12-05 09:27:50,306 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/model.safetensors "HTTP/1.1 302 Found"
+2026-12-05 09:27:50,584 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/xet-read-token/67ca28e610fd09986bd572cdf70b880e412a0be3 "HTTP/1.1 200 OK"
+2026-12-05 09:31:04,354 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:04,832 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/organizations/kernels-community/overview "HTTP/1.1 200 OK"
+2026-12-05 09:31:05,120 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/rotary/refs "HTTP/1.1 200 OK"
+2026-12-05 09:31:05,400 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/rotary/tree/5c678aa6d49045821ce21046d161f6156cc221ab/build?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:05,676 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/metadata.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:05,954 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2Fmetadata.json?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2Fmetadata.json=&etag=%22ddfbdd4d7b22d274ef122dfc56eba47231f73cf4%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:06,234 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/rotary/tree/5c678aa6d49045821ce21046d161f6156cc221ab?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:06,564 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/__init__.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:06,664 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/rotary/xet-read-token/5c678aa6d49045821ce21046d161f6156cc221ab "HTTP/1.1 200 OK"
+2026-12-05 09:31:06,672 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/layers.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:06,712 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/_ops.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:06,713 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/metadata.json.sigstore "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:06,716 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/rotary/resolve/5c678aa6d49045821ce21046d161f6156cc221ab/build/torch215-cu132-x86_64-linux/symbols.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:06,890 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2F__init__.py?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2F__init__.py=&etag=%22d742b5406aff4d4bb5655e67c227a73333a9f039%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:06,975 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2Flayers.py?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2Flayers.py=&etag=%22196f0c40d720ea8dd40815108da0e5becadf0ed2%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:07,014 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2Fmetadata.json.sigstore?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2Fmetadata.json.sigstore=&etag=%2208b852826261dc244324a423767d84813001dd62%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:07,025 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2Fsymbols.json?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2Fsymbols.json=&etag=%2277e30c129e5ec123480295ae197156faeef677c3%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:07,060 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/rotary/5c678aa6d49045821ce21046d161f6156cc221ab/build%2Ftorch215-cu132-x86_64-linux%2F_ops.py?%2Fkernels%2Fkernels-community%2Frotary%2Fresolve%2F5c678aa6d49045821ce21046d161f6156cc221ab%2Fbuild%2Ftorch215-cu132-x86_64-linux%2F_ops.py=&etag=%22c2a43fa567b335223a3a6d2f02b3e5b1949334fa%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:10,357 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:10,629 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/organizations/kernels-community/overview "HTTP/1.1 200 OK"
+2026-12-05 09:31:10,918 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/liger-kernels/refs "HTTP/1.1 200 OK"
+2026-12-05 09:31:11,192 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/liger-kernels/tree/2f438996e49be98739e35ed96eb6553683490ee9/build?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:11,468 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/metadata.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:11,761 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fmetadata.json?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fmetadata.json=&etag=%220c3eb5ca8dfe3e9c7ef2b3384afe1370eacb0b79%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,041 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/liger-kernels/tree/2f438996e49be98739e35ed96eb6553683490ee9?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,337 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/_ops.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,450 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/geglu.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,458 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/group_norm.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,461 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/dyt.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,489 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/jsd.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,493 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/fused_linear_cross_entropy.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,517 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/__init__.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,522 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/cross_entropy.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:12,618 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2F_ops.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2F_ops.py=&etag=%22be5d3576b1bc229d9bd377e5d9165c10abed0f9f%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,733 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fgroup_norm.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fgroup_norm.py=&etag=%227b85363b941881da8a0106ed8cf7cad9828033a0%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,736 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fgeglu.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fgeglu.py=&etag=%22cab9d8cd803b01e4a70ac100f62a346e4c813d2b%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,755 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fdyt.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fdyt.py=&etag=%223ab8606e188faa1658003ef5d2baac4f79347a4f%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,774 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fjsd.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fjsd.py=&etag=%22fc8939d6ca43b5a3bd6054c4695ea174eb7e3fe3%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,792 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Ffused_linear_cross_entropy.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Ffused_linear_cross_entropy.py=&etag=%2210c19bd539a4fedb6582abae7c2305542e7c8696%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,818 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2F__init__.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2F__init__.py=&etag=%222da566ad486370d9d985075cf05b858a1e7f7656%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,846 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fcross_entropy.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fcross_entropy.py=&etag=%22f3a130567199b3696c0a59f62e5085fe41fff1a1%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:12,895 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/kl_div.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,010 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/layer_norm.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,029 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/metadata.json.sigstore "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,030 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/layers.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,079 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/qwen2vl_mrope.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,106 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/rms_norm.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,127 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/rope.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,158 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/swiglu.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,171 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fkl_div.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fkl_div.py=&etag=%22f0c4c5e093e5f20cfeb364e0fba4961be356cdcb%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,301 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Flayer_norm.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Flayer_norm.py=&etag=%2290d7cbf2feb81bad3067c4b6b5805fd3ef11ed3e%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,302 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Flayers.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Flayers.py=&etag=%22840d659e85049428a4138b674da628fb6edebdc5%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,360 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fmetadata.json.sigstore?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fmetadata.json.sigstore=&etag=%221dbecb5c55097a4a4b53bdbf97403df38e12abc3%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,369 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fqwen2vl_mrope.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fqwen2vl_mrope.py=&etag=%22cdbd7255add2d891bea1249040cba7f6ab1f60e4%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,412 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Frms_norm.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Frms_norm.py=&etag=%220a76a5a581fb05744c8a804244455b4b9bce7a96%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,429 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Frope.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Frope.py=&etag=%22639ff81bc8d8ac0a5b9544da115d4c0d679277a7%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,448 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fswiglu.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fswiglu.py=&etag=%229776e44ad3126ec338ecfcef5801f371839aaf90%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,456 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/symbols.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,578 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/tiled_mlp.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,579 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/tvd.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,635 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/liger-kernels/resolve/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/utils.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:13,741 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Fsymbols.json?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Fsymbols.json=&etag=%22ad1ae9576b8482bfec8e266d895175cd989a58ef%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,854 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Ftiled_mlp.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Ftiled_mlp.py=&etag=%22ac7c127613f98aaaa3f9f0fd36b2dfdcd5dfb6c5%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,877 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Ftvd.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Ftvd.py=&etag=%22e6ed753ad5a7c392f5328cc73d1702fc88cd679a%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,933 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/liger-kernels/2f438996e49be98739e35ed96eb6553683490ee9/build%2Ftorch-cuda%2Futils.py?%2Fkernels%2Fkernels-community%2Fliger-kernels%2Fresolve%2F2f438996e49be98739e35ed96eb6553683490ee9%2Fbuild%2Ftorch-cuda%2Futils.py=&etag=%227288873e968b244caf404e53513f3d9f7aadd975%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:13,983 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:13,984 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:14,273 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/organizations/kernels-community/overview "HTTP/1.1 200 OK"
+2026-12-05 09:31:14,562 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/refs "HTTP/1.1 200 OK"
+2026-12-05 09:31:14,845 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/tree/4f0a0db9ca95992e611290b1c22809ff9e261117/build?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:15,232 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/metadata.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:15,522 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fmetadata.json?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fmetadata.json=&etag=%22e3e559fed3afbc353f751604e5f76353d73883ba%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:15,815 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/tree/4f0a0db9ca95992e611290b1c22809ff9e261117?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,109 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/__init__.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,132 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/symbols.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,135 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/_autograd.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,142 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/kernels/kernels-community/activation/xet-read-token/4f0a0db9ca95992e611290b1c22809ff9e261117 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,144 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/metadata.json.sigstore "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,150 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/layers.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,156 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/kernels/kernels-community/activation/resolve/4f0a0db9ca95992e611290b1c22809ff9e261117/build/torch-stable-abi210-cu132-x86_64-linux/_ops.py "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:16,394 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2F__init__.py?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2F__init__.py=&etag=%22cfce59ba42c1f11608bb13f7da601812a79649a0%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,415 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fsymbols.json?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fsymbols.json=&etag=%22aefd26645ebfc4f5396087d62becaeed524386c8%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,416 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fmetadata.json.sigstore?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2Fmetadata.json.sigstore=&etag=%22e9a08ce0ce1d401bc9dd54c997bcbccd647e63f3%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,426 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2Flayers.py?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2Flayers.py=&etag=%2207e57bd6a62336ba29de758220b94bbaedb16549%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,469 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2F_ops.py?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2F_ops.py=&etag=%222b3aed86f190b582711b5ccf46f63a4660decb52%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:16,475 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/kernels/kernels-community/activation/4f0a0db9ca95992e611290b1c22809ff9e261117/build%2Ftorch-stable-abi210-cu132-x86_64-linux%2F_autograd.py?%2Fkernels%2Fkernels-community%2Factivation%2Fresolve%2F4f0a0db9ca95992e611290b1c22809ff9e261117%2Fbuild%2Ftorch-stable-abi210-cu132-x86_64-linux%2F_autograd.py=&etag=%22381f3ceb9b971ce3fd24c79f7a1922af6f3c3325%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:19,968 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,968 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,968 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,968 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,968 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,969 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,970 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,971 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,971 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,971 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,971 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,971 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,972 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,973 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,974 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,975 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,975 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,975 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,975 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,975 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,976 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,976 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,976 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,977 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,978 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,979 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,980 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,980 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,980 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,980 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,980 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,981 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,982 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,983 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,983 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,983 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,983 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,983 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,984 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,985 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,986 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,987 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,987 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,987 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,987 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,987 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,988 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,988 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,988 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,988 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,989 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,989 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,989 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,989 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,989 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,990 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,990 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,990 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,990 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,991 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,991 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,991 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,991 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,992 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,992 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,992 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,992 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,992 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,993 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,993 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,993 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,993 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,993 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,994 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,995 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,995 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,995 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,995 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,995 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,996 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,996 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,996 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,996 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,996 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/rotary` (revision: version 2), layer `apply_rotary_transformers`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,997 INFO     root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `Silu`
+2026-12-05 09:31:19,998 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,998 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:19,998 INFO     root: Using function/layer from repo `kernels-community/liger-kernels` (revision: version 4), layer `LigerRMSNorm`
+2026-12-05 09:31:20,287 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:20,581 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/generation_config.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fgeneration_config.json=&etag=%221701c94a2d41cf481d693ac12073f6616c217da1%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:20,860 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:21,132 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:21,416 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:21,701 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:21,978 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/tokenizer_config.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Ftokenizer_config.json=&etag=%22ba9696db7b8ebed5eac4ae855d1a4b8120608271%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:22,269 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:22,546 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:22,852 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/vocab.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:23,142 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/merges.txt "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:23,422 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/tokenizer.json "HTTP/1.1 302 Found"
+2026-12-05 09:31:27,517 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:27,790 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-05 09:31:28,064 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/chat_template.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:28,346 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/chat_template.jinja?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fchat_template.jinja=&etag=%2201be9b307daa2d425f7c168c9fb145a286e0afb4%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:28,617 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/additional_chat_templates/reranker.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:28,909 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/additional_chat_templates%2Freranker.jinja?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2Fadditional_chat_templates%2Freranker.jinja=&etag=%220e6ae6506146d8c203ed53ac95597d8b309450bb%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:29,996 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B "HTTP/1.1 200 OK"
+2026-12-05 09:31:30,301 INFO     httpx2: HTTP Request: HEAD https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/resolve/67ca28e610fd09986bd572cdf70b880e412a0be3/1_LogitScore/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-05 09:31:30,574 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/67ca28e610fd09986bd572cdf70b880e412a0be3/1_LogitScore%2Fconfig.json?%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2Fresolve%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2F1_LogitScore%2Fconfig.json=&etag=%223b3b77cfb06b3300f1109eb09855e2851b4a8de1%22 "HTTP/1.1 200 OK"
+2026-12-05 09:31:30,580 INFO     sentence_transformers.base.model: Loaded 7 prompts with these keys: ['chinese_web_search', 'claim_verification', 'code_search', 'coding_qa', 'legal', 'long_document', 'web_search']
+2026-12-05 09:31:30,580 WARNING  sentence_transformers.base.model: Default prompt name is set to 'web_search'. This prompt applies unless overridden by `prompt`, `prompt_name`, or a method-specific prompt, including an empty prompt.
+2026-12-05 09:31:30,883 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B "HTTP/1.1 200 OK"
+2026-12-05 09:31:31,176 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:31,465 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 09:31:32,600 INFO     httpx2: HTTP Request: GET https://huggingface.co/api/models/Yuanbao-Search/Yuanbao-Reranker-0.6B "HTTP/1.1 200 OK"
+2026-12-05 09:31:32,620 INFO     model_runner: model loaded; available prompt names: ['chinese_web_search', 'claim_verification', 'code_search', 'coding_qa', 'legal', 'long_document', 'web_search']
+2026-12-05 09:31:32,621 INFO     activity: MODEL_LOADED  -         load_time=236.4s gpu_mem=532.7MB prompts=['chinese_web_search', 'claim_verification', 'code_search', 'coding_qa', 'legal', 'long_document', 'web_search']
+2026-12-05 09:31:32,622 INFO     activity: WARMUP        -         running one worst-case step
+2026-12-05 09:31:32,993 CRITICAL activity: FATAL         -         startup failed: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl. | exiting
+2026-12-05 09:31:32,993 CRITICAL app: startup failed
+Traceback (most recent call last):
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/app.py", line 151, in _startup
+    info = await asyncio.wait_for(loop.run_in_executor(srv.gpu_exec, srv.runner.warmup),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  config.STARTUP_TIMEOUT_S)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/asyncio/tasks.py", line 488, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/model_runner.py", line 130, in warmup
+    self._raw(pairs, None)                             # first call: kernel setup, allocator growth
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/model_runner.py", line 105, in _raw
+    arr = self.model.predict(
+        pairs,
+    ...<3 lines>...
+        convert_to_numpy=True,
+    )
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in inference_mode
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/util/decorators.py", line 46, in wrapper
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/util/decorators.py", line 220, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/cross_encoder/model.py", line 655, in predict
+    pred_scores = self._inference(inputs, device=device, **inference_kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in inference_mode
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/cross_encoder/model.py", line 699, in _inference
+    out_features = self(features, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/base/model.py", line 642, in forward
+    input = module(input, **module_kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/sentence_transformers/base/modules/transformer.py", line 1692, in forward
+    model_output = model_method(**filtered_kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 472, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ~~~~~~~~~~^
+        input_ids=input_ids,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/generic.py", line 1227, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/output_capturing.py", line 362, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 299, in forward
+    hidden_states = self.input_layernorm(hidden_states)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sagar/.cache/huggingface/hub/kernels--kernels-community--liger-kernels/snapshots/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/layers.py", line 23, in forward
+    return LigerRMSNormFunction.apply(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        hidden_states,
+        ^^^^^^^^^^^^^^
+    ...<6 lines>...
+        None,
+        ^^^^^
+    )
+    ^
+  File "/home/sagar/.cache/huggingface/hub/kernels--kernels-community--liger-kernels/snapshots/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/utils.py", line 65, in wrapper
+    return fn(ctx, *args, **kwargs)
+  File "/home/sagar/.cache/huggingface/hub/kernels--kernels-community--liger-kernels/snapshots/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/rms_norm.py", line 624, in forward
+    Y, X, RSTD, BLOCK_SIZE, num_warps, casting_mode = rms_norm_forward(X, W, eps, offset, casting_mode, row_mode)
+                                                      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sagar/.cache/huggingface/hub/kernels--kernels-community--liger-kernels/snapshots/2f438996e49be98739e35ed96eb6553683490ee9/build/torch-cuda/rms_norm.py", line 446, in rms_norm_forward
+    _rms_norm_forward_kernel[(n_rows,)](
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        Y,
+        ^^
+    ...<14 lines>...
+        **kernel_args,  # XPU-specific optimization
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/jit.py", line 375, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/jit.py", line 739, in run
+    device = driver.active.get_current_device()
+             ^^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/driver.py", line 39, in active
+    self._active = self.default
+                   ^^^^^^^^^^^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/driver.py", line 33, in default
+    self._default = _create_driver()
+                    ~~~~~~~~~~~~~~^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+    return active_drivers[0]()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/backends/nvidia/driver.py", line 348, in __init__
+    self.utils = CudaUtils()  # TODO: make static
+                 ~~~~~~~~~^^
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/backends/nvidia/driver.py", line 102, in __init__
+    mod = compile_module_from_file(
+        src_path=os.path.join(dirname, "driver.c"),
+    ...<3 lines>...
+        libraries=libraries,
+    )
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+    return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+    return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+                       libraries=libraries, ccflags=ccflags, language=language, load_module=load_module)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/build.py", line 149, in _compile_so
+    so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+                language=language)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/build.py", line 66, in _build
+    cc = _find_compiler(language)
+  File "/home/sagar/workspace/Re-ranker/Re_ranker_hosting/re_rank_host/lib/python3.14/site-packages/triton/runtime/build.py", line 32, in _find_compiler
+    raise RuntimeError(
+        "Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.")
+RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.

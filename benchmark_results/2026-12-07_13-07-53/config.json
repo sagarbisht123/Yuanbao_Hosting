@@ -1,0 +1,57 @@
+{
+  "benchmark_args": {
+    "url": "http://localhost:8000",
+    "docs": [
+      100,
+      250,
+      500
+    ],
+    "concurrency": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "duration": 60,
+    "words": 200,
+    "timeout": 300,
+    "sample_interval": 1.0,
+    "out": null
+  },
+  "server_status_before": {
+    "ready": true,
+    "not_ready_reason": null,
+    "run_dir": "/app/runs/2026-12-07_13-01-47",
+    "queue": {
+      "active": 0,
+      "pending": 0,
+      "pending_pairs": 0,
+      "gpu_mem_mb": 532.7,
+      "not_ready_reason": null
+    },
+    "counters": {},
+    "prompt_names": [
+      "chinese_web_search",
+      "claim_verification",
+      "code_search",
+      "coding_qa",
+      "legal",
+      "long_document",
+      "web_search"
+    ],
+    "config": {
+      "batch_size": 8,
+      "max_active_requests": 3,
+      "max_batch_tokens": 12288,
+      "max_doc_tokens": 1500,
+      "max_query_tokens": 100,
+      "max_docs_per_request": 500,
+      "request_timeout_s": 180
+    }
+  },
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_total_mb": 6141.0,
+  "local_resource_sampling": true
+}

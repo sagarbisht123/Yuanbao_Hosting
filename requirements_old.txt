@@ -1,0 +1,20 @@
+# Pinned versions.
+#
+# TESTED together (CPU, tiny local model + the fake-model smoke test):
+#   torch 2.15.0, transformers 5.26.0, sentence-transformers 6.3.0,
+#   fastapi 0.165.1, uvicorn 0.54.0, pydantic 2.13.5, requests 2.34.2
+# NOT tested here (needs a CUDA GPU): accelerate, bitsandbytes (4-bit loading).
+#   They are pinned to the newest versions available when this was written.
+#
+# torch: Colab and most Azure GPU images already ship a CUDA build of torch. If so, do NOT reinstall it;
+# remove the torch line below. Otherwise install the build matching your CUDA version from pytorch.org.
+torch==2.15.0
+transformers==5.26.0
+sentence-transformers==6.3.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+
+fastapi==0.165.1
+uvicorn==0.54.0
+pydantic==2.13.5
+requests==2.34.2

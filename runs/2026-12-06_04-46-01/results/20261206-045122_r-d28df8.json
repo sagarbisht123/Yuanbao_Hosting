@@ -1,0 +1,29 @@
+{
+  "request_id": "r-d28df8",
+  "created_at": "2026-12-06T04:51:22",
+  "query": "capital of China",
+  "prompt_name": null,
+  "n_documents": 3,
+  "top_n": 50,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 0,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 2,
+      "index": 1,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 3,
+      "index": 2,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    }
+  ]
+}

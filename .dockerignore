@@ -1,0 +1,13 @@
+# keep the image small and free of local junk
+re_rank_host/
+venv/
+.venv/
+__pycache__/
+*.pyc
+runs/
+benchmark_results/
+*.png
+*.csv
+*.jsonl
+*.log
+.git/

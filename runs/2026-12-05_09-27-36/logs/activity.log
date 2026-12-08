@@ -1,0 +1,6 @@
+09:27:36.267  SERVER_START  -         run_dir=/home/sagar/workspace/Re-ranker/Re_ranker_hosting/runs/2026-12-05_09-27-36 fake_model=False
+09:27:36.267  CONFIG        -         batch_size=8 max_active_requests=3 max_batch_tokens=12288 queue=20 reqs/2000 docs timeouts(queue/request/step)=60/180/60s
+09:27:36.267  MODEL_LOADING -         Yuanbao-Search/Yuanbao-Reranker-0.6B 4bit=True
+09:31:32.621  MODEL_LOADED  -         load_time=236.4s gpu_mem=532.7MB prompts=['chinese_web_search', 'claim_verification', 'code_search', 'coding_qa', 'legal', 'long_document', 'web_search']
+09:31:32.622  WARMUP        -         running one worst-case step
+09:31:32.993  FATAL         -         startup failed: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl. | exiting

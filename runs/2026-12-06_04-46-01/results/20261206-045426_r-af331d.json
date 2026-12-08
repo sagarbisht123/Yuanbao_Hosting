@@ -1,0 +1,17 @@
+{
+  "request_id": "r-af331d",
+  "created_at": "2026-12-06T04:54:26",
+  "query": "capital city question number 0",
+  "prompt_name": null,
+  "n_documents": 1,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 0,
+      "relevance_score": 0.09947021305561066,
+      "document": "capital city source factor data method output input source level input signal market report output result level result process energy"
+    }
+  ]
+}

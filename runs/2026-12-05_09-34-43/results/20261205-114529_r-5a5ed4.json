@@ -1,0 +1,3011 @@
+{
+  "request_id": "r-5a5ed4",
+  "created_at": "2026-12-05T11:45:29",
+  "query": "capital of China",
+  "prompt_name": null,
+  "n_documents": 500,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 496,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 2,
+      "index": 497,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 3,
+      "index": 498,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 4,
+      "index": 499,
+      "relevance_score": 0.9895108342170715,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 5,
+      "index": 0,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 6,
+      "index": 1,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 7,
+      "index": 2,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 8,
+      "index": 3,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 9,
+      "index": 4,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 10,
+      "index": 5,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 11,
+      "index": 6,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 12,
+      "index": 7,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 13,
+      "index": 8,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 14,
+      "index": 9,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 15,
+      "index": 10,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 16,
+      "index": 11,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 17,
+      "index": 12,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 18,
+      "index": 13,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 19,
+      "index": 14,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 20,
+      "index": 15,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 21,
+      "index": 16,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 22,
+      "index": 17,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 23,
+      "index": 18,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 24,
+      "index": 19,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 25,
+      "index": 20,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 26,
+      "index": 21,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 27,
+      "index": 22,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 28,
+      "index": 23,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 29,
+      "index": 24,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 30,
+      "index": 25,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 31,
+      "index": 26,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 32,
+      "index": 27,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 33,
+      "index": 28,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 34,
+      "index": 29,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 35,
+      "index": 30,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 36,
+      "index": 31,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 37,
+      "index": 32,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 38,
+      "index": 33,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 39,
+      "index": 34,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 40,
+      "index": 35,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 41,
+      "index": 36,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 42,
+      "index": 37,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 43,
+      "index": 38,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 44,
+      "index": 39,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 45,
+      "index": 40,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 46,
+      "index": 41,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 47,
+      "index": 42,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 48,
+      "index": 43,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 49,
+      "index": 44,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 50,
+      "index": 45,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 51,
+      "index": 46,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 52,
+      "index": 47,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 53,
+      "index": 48,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 54,
+      "index": 49,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 55,
+      "index": 50,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 56,
+      "index": 51,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 57,
+      "index": 52,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 58,
+      "index": 53,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 59,
+      "index": 54,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 60,
+      "index": 55,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 61,
+      "index": 56,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 62,
+      "index": 57,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 63,
+      "index": 58,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 64,
+      "index": 59,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 65,
+      "index": 60,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 66,
+      "index": 61,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 67,
+      "index": 62,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 68,
+      "index": 63,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 69,
+      "index": 64,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 70,
+      "index": 65,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 71,
+      "index": 66,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 72,
+      "index": 67,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 73,
+      "index": 68,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 74,
+      "index": 69,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 75,
+      "index": 70,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 76,
+      "index": 71,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 77,
+      "index": 72,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 78,
+      "index": 73,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 79,
+      "index": 74,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 80,
+      "index": 75,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 81,
+      "index": 76,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 82,
+      "index": 77,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 83,
+      "index": 78,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 84,
+      "index": 79,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 85,
+      "index": 80,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 86,
+      "index": 81,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 87,
+      "index": 82,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 88,
+      "index": 83,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 89,
+      "index": 84,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 90,
+      "index": 85,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 91,
+      "index": 86,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 92,
+      "index": 87,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 93,
+      "index": 88,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 94,
+      "index": 89,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 95,
+      "index": 90,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 96,
+      "index": 91,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 97,
+      "index": 92,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 98,
+      "index": 93,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 99,
+      "index": 94,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 100,
+      "index": 95,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 101,
+      "index": 96,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 102,
+      "index": 97,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 103,
+      "index": 98,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 104,
+      "index": 99,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 105,
+      "index": 100,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 106,
+      "index": 101,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 107,
+      "index": 102,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 108,
+      "index": 103,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 109,
+      "index": 104,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 110,
+      "index": 105,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 111,
+      "index": 106,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 112,
+      "index": 107,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 113,
+      "index": 108,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 114,
+      "index": 109,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 115,
+      "index": 110,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 116,
+      "index": 111,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 117,
+      "index": 112,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 118,
+      "index": 113,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 119,
+      "index": 114,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 120,
+      "index": 115,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 121,
+      "index": 116,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 122,
+      "index": 117,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 123,
+      "index": 118,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 124,
+      "index": 119,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 125,
+      "index": 120,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 126,
+      "index": 121,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 127,
+      "index": 122,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 128,
+      "index": 123,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 129,
+      "index": 124,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 130,
+      "index": 125,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 131,
+      "index": 126,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 132,
+      "index": 127,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 133,
+      "index": 128,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 134,
+      "index": 129,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 135,
+      "index": 130,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 136,
+      "index": 131,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 137,
+      "index": 132,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 138,
+      "index": 133,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 139,
+      "index": 134,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 140,
+      "index": 135,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 141,
+      "index": 136,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 142,
+      "index": 137,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 143,
+      "index": 138,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 144,
+      "index": 139,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 145,
+      "index": 140,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 146,
+      "index": 141,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 147,
+      "index": 142,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 148,
+      "index": 143,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 149,
+      "index": 144,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 150,
+      "index": 145,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 151,
+      "index": 146,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 152,
+      "index": 147,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 153,
+      "index": 148,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 154,
+      "index": 149,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 155,
+      "index": 150,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 156,
+      "index": 151,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 157,
+      "index": 152,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 158,
+      "index": 153,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 159,
+      "index": 154,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 160,
+      "index": 155,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 161,
+      "index": 156,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 162,
+      "index": 157,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 163,
+      "index": 158,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 164,
+      "index": 159,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 165,
+      "index": 160,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 166,
+      "index": 161,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 167,
+      "index": 162,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 168,
+      "index": 163,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 169,
+      "index": 164,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 170,
+      "index": 165,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 171,
+      "index": 166,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 172,
+      "index": 167,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 173,
+      "index": 168,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 174,
+      "index": 169,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 175,
+      "index": 170,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 176,
+      "index": 171,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 177,
+      "index": 172,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 178,
+      "index": 173,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 179,
+      "index": 174,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 180,
+      "index": 175,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 181,
+      "index": 176,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 182,
+      "index": 177,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 183,
+      "index": 178,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 184,
+      "index": 179,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 185,
+      "index": 180,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 186,
+      "index": 181,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 187,
+      "index": 182,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 188,
+      "index": 183,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 189,
+      "index": 184,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 190,
+      "index": 185,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 191,
+      "index": 186,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 192,
+      "index": 187,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 193,
+      "index": 188,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 194,
+      "index": 189,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 195,
+      "index": 190,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 196,
+      "index": 191,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 197,
+      "index": 192,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 198,
+      "index": 193,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 199,
+      "index": 194,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 200,
+      "index": 195,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 201,
+      "index": 196,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 202,
+      "index": 197,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 203,
+      "index": 198,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 204,
+      "index": 199,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 205,
+      "index": 200,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 206,
+      "index": 201,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 207,
+      "index": 202,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 208,
+      "index": 203,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 209,
+      "index": 204,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 210,
+      "index": 205,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 211,
+      "index": 206,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 212,
+      "index": 207,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 213,
+      "index": 208,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 214,
+      "index": 209,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 215,
+      "index": 210,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 216,
+      "index": 211,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 217,
+      "index": 212,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 218,
+      "index": 213,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 219,
+      "index": 214,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 220,
+      "index": 215,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 221,
+      "index": 216,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 222,
+      "index": 217,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 223,
+      "index": 218,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 224,
+      "index": 219,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 225,
+      "index": 220,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 226,
+      "index": 221,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 227,
+      "index": 222,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 228,
+      "index": 223,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 229,
+      "index": 224,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 230,
+      "index": 225,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 231,
+      "index": 226,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 232,
+      "index": 227,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 233,
+      "index": 228,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 234,
+      "index": 229,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 235,
+      "index": 230,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 236,
+      "index": 231,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 237,
+      "index": 232,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 238,
+      "index": 233,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 239,
+      "index": 234,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 240,
+      "index": 235,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 241,
+      "index": 236,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 242,
+      "index": 237,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 243,
+      "index": 238,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 244,
+      "index": 239,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 245,
+      "index": 240,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 246,
+      "index": 241,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 247,
+      "index": 242,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 248,
+      "index": 243,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 249,
+      "index": 244,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 250,
+      "index": 245,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 251,
+      "index": 246,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 252,
+      "index": 247,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 253,
+      "index": 248,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 254,
+      "index": 249,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 255,
+      "index": 250,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 256,
+      "index": 251,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 257,
+      "index": 252,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 258,
+      "index": 253,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 259,
+      "index": 254,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 260,
+      "index": 255,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 261,
+      "index": 256,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 262,
+      "index": 257,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 263,
+      "index": 258,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 264,
+      "index": 259,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 265,
+      "index": 260,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 266,
+      "index": 261,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 267,
+      "index": 262,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 268,
+      "index": 263,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 269,
+      "index": 264,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 270,
+      "index": 265,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 271,
+      "index": 266,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 272,
+      "index": 267,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 273,
+      "index": 268,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 274,
+      "index": 269,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 275,
+      "index": 270,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 276,
+      "index": 271,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 277,
+      "index": 272,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 278,
+      "index": 273,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 279,
+      "index": 274,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 280,
+      "index": 275,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 281,
+      "index": 276,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 282,
+      "index": 277,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 283,
+      "index": 278,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 284,
+      "index": 279,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 285,
+      "index": 280,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 286,
+      "index": 281,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 287,
+      "index": 282,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 288,
+      "index": 283,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 289,
+      "index": 284,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 290,
+      "index": 285,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 291,
+      "index": 286,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 292,
+      "index": 287,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 293,
+      "index": 288,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 294,
+      "index": 289,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 295,
+      "index": 290,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 296,
+      "index": 291,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 297,
+      "index": 292,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 298,
+      "index": 293,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 299,
+      "index": 294,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 300,
+      "index": 295,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 301,
+      "index": 296,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 302,
+      "index": 297,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 303,
+      "index": 298,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 304,
+      "index": 299,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 305,
+      "index": 300,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 306,
+      "index": 301,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 307,
+      "index": 302,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 308,
+      "index": 303,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 309,
+      "index": 304,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 310,
+      "index": 305,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 311,
+      "index": 306,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 312,
+      "index": 307,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 313,
+      "index": 308,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 314,
+      "index": 309,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 315,
+      "index": 310,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 316,
+      "index": 311,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 317,
+      "index": 312,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 318,
+      "index": 313,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 319,
+      "index": 314,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 320,
+      "index": 315,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 321,
+      "index": 316,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 322,
+      "index": 317,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 323,
+      "index": 318,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 324,
+      "index": 319,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 325,
+      "index": 320,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 326,
+      "index": 321,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 327,
+      "index": 322,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 328,
+      "index": 323,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 329,
+      "index": 324,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 330,
+      "index": 325,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 331,
+      "index": 326,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 332,
+      "index": 327,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 333,
+      "index": 328,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 334,
+      "index": 329,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 335,
+      "index": 330,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 336,
+      "index": 331,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 337,
+      "index": 332,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 338,
+      "index": 333,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 339,
+      "index": 334,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 340,
+      "index": 335,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 341,
+      "index": 336,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 342,
+      "index": 337,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 343,
+      "index": 338,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 344,
+      "index": 339,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 345,
+      "index": 340,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 346,
+      "index": 341,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 347,
+      "index": 342,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 348,
+      "index": 343,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 349,
+      "index": 344,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 350,
+      "index": 345,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 351,
+      "index": 346,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 352,
+      "index": 347,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 353,
+      "index": 348,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 354,
+      "index": 349,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 355,
+      "index": 350,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 356,
+      "index": 351,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 357,
+      "index": 352,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 358,
+      "index": 353,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 359,
+      "index": 354,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 360,
+      "index": 355,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 361,
+      "index": 356,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 362,
+      "index": 357,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 363,
+      "index": 358,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 364,
+      "index": 359,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 365,
+      "index": 360,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 366,
+      "index": 361,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 367,
+      "index": 362,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 368,
+      "index": 363,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 369,
+      "index": 364,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 370,
+      "index": 365,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 371,
+      "index": 366,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 372,
+      "index": 367,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 373,
+      "index": 368,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 374,
+      "index": 369,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 375,
+      "index": 370,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 376,
+      "index": 371,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 377,
+      "index": 372,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 378,
+      "index": 373,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 379,
+      "index": 374,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 380,
+      "index": 375,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 381,
+      "index": 376,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 382,
+      "index": 377,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 383,
+      "index": 378,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 384,
+      "index": 379,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 385,
+      "index": 380,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 386,
+      "index": 381,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 387,
+      "index": 382,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 388,
+      "index": 383,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 389,
+      "index": 384,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 390,
+      "index": 385,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 391,
+      "index": 386,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 392,
+      "index": 387,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 393,
+      "index": 388,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 394,
+      "index": 389,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 395,
+      "index": 390,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 396,
+      "index": 391,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 397,
+      "index": 392,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 398,
+      "index": 393,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 399,
+      "index": 394,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 400,
+      "index": 395,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 401,
+      "index": 396,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 402,
+      "index": 397,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 403,
+      "index": 398,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 404,
+      "index": 399,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 405,
+      "index": 400,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 406,
+      "index": 401,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 407,
+      "index": 402,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 408,
+      "index": 403,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 409,
+      "index": 404,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 410,
+      "index": 405,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 411,
+      "index": 406,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 412,
+      "index": 407,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 413,
+      "index": 408,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 414,
+      "index": 409,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 415,
+      "index": 410,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 416,
+      "index": 411,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 417,
+      "index": 412,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 418,
+      "index": 413,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 419,
+      "index": 414,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 420,
+      "index": 415,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 421,
+      "index": 416,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 422,
+      "index": 417,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 423,
+      "index": 418,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 424,
+      "index": 419,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 425,
+      "index": 420,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 426,
+      "index": 421,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 427,
+      "index": 422,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 428,
+      "index": 423,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 429,
+      "index": 424,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 430,
+      "index": 425,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 431,
+      "index": 426,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 432,
+      "index": 427,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 433,
+      "index": 428,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 434,
+      "index": 429,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 435,
+      "index": 430,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 436,
+      "index": 431,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 437,
+      "index": 432,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 438,
+      "index": 433,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 439,
+      "index": 434,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 440,
+      "index": 435,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 441,
+      "index": 436,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 442,
+      "index": 437,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 443,
+      "index": 438,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 444,
+      "index": 439,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 445,
+      "index": 440,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 446,
+      "index": 441,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 447,
+      "index": 442,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 448,
+      "index": 443,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 449,
+      "index": 444,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 450,
+      "index": 445,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 451,
+      "index": 446,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 452,
+      "index": 447,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 453,
+      "index": 448,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 454,
+      "index": 449,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 455,
+      "index": 450,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 456,
+      "index": 451,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 457,
+      "index": 452,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 458,
+      "index": 453,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 459,
+      "index": 454,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 460,
+      "index": 455,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 461,
+      "index": 456,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 462,
+      "index": 457,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 463,
+      "index": 458,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 464,
+      "index": 459,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 465,
+      "index": 460,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 466,
+      "index": 461,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 467,
+      "index": 462,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 468,
+      "index": 463,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 469,
+      "index": 464,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 470,
+      "index": 465,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 471,
+      "index": 466,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 472,
+      "index": 467,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 473,
+      "index": 468,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 474,
+      "index": 469,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 475,
+      "index": 470,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 476,
+      "index": 471,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 477,
+      "index": 472,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 478,
+      "index": 473,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 479,
+      "index": 474,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 480,
+      "index": 475,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 481,
+      "index": 476,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 482,
+      "index": 477,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 483,
+      "index": 478,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 484,
+      "index": 479,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 485,
+      "index": 480,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 486,
+      "index": 481,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 487,
+      "index": 482,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 488,
+      "index": 483,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 489,
+      "index": 484,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 490,
+      "index": 485,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 491,
+      "index": 486,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 492,
+      "index": 487,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 493,
+      "index": 488,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 494,
+      "index": 489,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 495,
+      "index": 490,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 496,
+      "index": 491,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 497,
+      "index": 492,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 498,
+      "index": 493,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 499,
+      "index": 494,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 500,
+      "index": 495,
+      "relevance_score": 0.9893474578857422,
+      "document": "Beijing is the capital of China."
+    }
+  ]
+}

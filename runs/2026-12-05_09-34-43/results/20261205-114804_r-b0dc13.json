@@ -1,0 +1,611 @@
+{
+  "request_id": "r-b0dc13",
+  "created_at": "2026-12-05T11:48:04",
+  "query": "capital of France (case 8)",
+  "prompt_name": null,
+  "n_documents": 100,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 8,
+      "relevance_score": 0.9890130758285522,
+      "document": "Document 8 about capital of France. Document 8 about capital of France. "
+    },
+    {
+      "rank": 2,
+      "index": 80,
+      "relevance_score": 0.8824278712272644,
+      "document": "Document 80 about capital of France. Document 80 about capital of France. Document 80 about capital of France. Document 80 about capital of France. "
+    },
+    {
+      "rank": 3,
+      "index": 88,
+      "relevance_score": 0.8670357465744019,
+      "document": "Document 88 about capital of France. Document 88 about capital of France. Document 88 about capital of France. Document 88 about capital of France. Document 88 about capital of France. "
+    },
+    {
+      "rank": 4,
+      "index": 0,
+      "relevance_score": 0.6959583163261414,
+      "document": "Document 0 about capital of France. "
+    },
+    {
+      "rank": 5,
+      "index": 72,
+      "relevance_score": 0.6926419734954834,
+      "document": "Document 72 about capital of France. Document 72 about capital of France. Document 72 about capital of France. "
+    },
+    {
+      "rank": 6,
+      "index": 64,
+      "relevance_score": 0.6893056035041809,
+      "document": "Document 64 about capital of France. Document 64 about capital of France. "
+    },
+    {
+      "rank": 7,
+      "index": 16,
+      "relevance_score": 0.6548947095870972,
+      "document": "Document 16 about capital of France. Document 16 about capital of France. Document 16 about capital of France. "
+    },
+    {
+      "rank": 8,
+      "index": 56,
+      "relevance_score": 0.6548947095870972,
+      "document": "Document 56 about capital of France. "
+    },
+    {
+      "rank": 9,
+      "index": 96,
+      "relevance_score": 0.6477982401847839,
+      "document": "Document 96 about capital of France. Document 96 about capital of France. Document 96 about capital of France. Document 96 about capital of France. Document 96 about capital of France. Document 96 about capital of France. "
+    },
+    {
+      "rank": 10,
+      "index": 32,
+      "relevance_score": 0.6442251205444336,
+      "document": "Document 32 about capital of France. Document 32 about capital of France. Document 32 about capital of France. Document 32 about capital of France. Document 32 about capital of France. "
+    },
+    {
+      "rank": 11,
+      "index": 24,
+      "relevance_score": 0.6297746300697327,
+      "document": "Document 24 about capital of France. Document 24 about capital of France. Document 24 about capital of France. Document 24 about capital of France. "
+    },
+    {
+      "rank": 12,
+      "index": 40,
+      "relevance_score": 0.6187804341316223,
+      "document": "Document 40 about capital of France. Document 40 about capital of France. Document 40 about capital of France. Document 40 about capital of France. Document 40 about capital of France. Document 40 about capital of France. "
+    },
+    {
+      "rank": 13,
+      "index": 48,
+      "relevance_score": 0.6113819479942322,
+      "document": "Document 48 about capital of France. Document 48 about capital of France. Document 48 about capital of France. Document 48 about capital of France. Document 48 about capital of France. Document 48 about capital of France. Document 48 about capital of France. "
+    },
+    {
+      "rank": 14,
+      "index": 84,
+      "relevance_score": 0.0011695103021338582,
+      "document": "Document 84 about history of Rome. "
+    },
+    {
+      "rank": 15,
+      "index": 87,
+      "relevance_score": 0.0004728544445242733,
+      "document": "Document 87 about tax filing deadline. Document 87 about tax filing deadline. Document 87 about tax filing deadline. Document 87 about tax filing deadline. "
+    },
+    {
+      "rank": 16,
+      "index": 81,
+      "relevance_score": 0.00027372167096473277,
+      "document": "Document 81 about python sort list. Document 81 about python sort list. Document 81 about python sort list. Document 81 about python sort list. Document 81 about python sort list. "
+    },
+    {
+      "rank": 17,
+      "index": 89,
+      "relevance_score": 0.00025315635139122605,
+      "document": "Document 89 about python sort list. Document 89 about python sort list. Document 89 about python sort list. Document 89 about python sort list. Document 89 about python sort list. Document 89 about python sort list. "
+    },
+    {
+      "rank": 18,
+      "index": 86,
+      "relevance_score": 0.0001823546044761315,
+      "document": "Document 86 about how engines work. Document 86 about how engines work. Document 86 about how engines work. "
+    },
+    {
+      "rank": 19,
+      "index": 83,
+      "relevance_score": 0.00016093082376755774,
+      "document": "Document 83 about symptoms of flu. Document 83 about symptoms of flu. Document 83 about symptoms of flu. Document 83 about symptoms of flu. Document 83 about symptoms of flu. Document 83 about symptoms of flu. Document 83 about symptoms of flu. "
+    },
+    {
+      "rank": 20,
+      "index": 85,
+      "relevance_score": 0.00013982206291984767,
+      "document": "Document 85 about bake sourdough bread. Document 85 about bake sourdough bread. "
+    },
+    {
+      "rank": 21,
+      "index": 82,
+      "relevance_score": 0.00012731103925034404,
+      "document": "Document 82 about how photosynthesis works. Document 82 about how photosynthesis works. Document 82 about how photosynthesis works. Document 82 about how photosynthesis works. Document 82 about how photosynthesis works. Document 82 about how photosynthesis works. "
+    },
+    {
+      "rank": 22,
+      "index": 60,
+      "relevance_score": 0.00012148174573667347,
+      "document": "Document 60 about history of Rome. Document 60 about history of Rome. Document 60 about history of Rome. Document 60 about history of Rome. Document 60 about history of Rome. "
+    },
+    {
+      "rank": 23,
+      "index": 68,
+      "relevance_score": 0.0001195985751110129,
+      "document": "Document 68 about history of Rome. Document 68 about history of Rome. Document 68 about history of Rome. Document 68 about history of Rome. Document 68 about history of Rome. Document 68 about history of Rome. "
+    },
+    {
+      "rank": 24,
+      "index": 4,
+      "relevance_score": 0.00011774459562730044,
+      "document": "Document 4 about history of Rome. Document 4 about history of Rome. Document 4 about history of Rome. Document 4 about history of Rome. Document 4 about history of Rome. "
+    },
+    {
+      "rank": 25,
+      "index": 12,
+      "relevance_score": 0.00011591933434829116,
+      "document": "Document 12 about history of Rome. Document 12 about history of Rome. Document 12 about history of Rome. Document 12 about history of Rome. Document 12 about history of Rome. Document 12 about history of Rome. "
+    },
+    {
+      "rank": 26,
+      "index": 20,
+      "relevance_score": 0.00011591933434829116,
+      "document": "Document 20 about history of Rome. Document 20 about history of Rome. Document 20 about history of Rome. Document 20 about history of Rome. Document 20 about history of Rome. Document 20 about history of Rome. Document 20 about history of Rome. "
+    },
+    {
+      "rank": 27,
+      "index": 52,
+      "relevance_score": 0.00010889690747717395,
+      "document": "Document 52 about history of Rome. Document 52 about history of Rome. Document 52 about history of Rome. Document 52 about history of Rome. "
+    },
+    {
+      "rank": 28,
+      "index": 92,
+      "relevance_score": 0.00010889690747717395,
+      "document": "Document 92 about history of Rome. Document 92 about history of Rome. "
+    },
+    {
+      "rank": 29,
+      "index": 76,
+      "relevance_score": 0.00010554686014074832,
+      "document": "Document 76 about history of Rome. Document 76 about history of Rome. Document 76 about history of Rome. Document 76 about history of Rome. Document 76 about history of Rome. Document 76 about history of Rome. Document 76 about history of Rome. "
+    },
+    {
+      "rank": 30,
+      "index": 28,
+      "relevance_score": 9.7615658887662e-05,
+      "document": "Document 28 about history of Rome. "
+    },
+    {
+      "rank": 31,
+      "index": 36,
+      "relevance_score": 8.750300185056403e-05,
+      "document": "Document 36 about history of Rome. Document 36 about history of Rome. "
+    },
+    {
+      "rank": 32,
+      "index": 44,
+      "relevance_score": 8.481103577651083e-05,
+      "document": "Document 44 about history of Rome. Document 44 about history of Rome. Document 44 about history of Rome. "
+    },
+    {
+      "rank": 33,
+      "index": 7,
+      "relevance_score": 5.829126530443318e-05,
+      "document": "Document 7 about tax filing deadline. "
+    },
+    {
+      "rank": 34,
+      "index": 63,
+      "relevance_score": 5.738759500673041e-05,
+      "document": "Document 63 about tax filing deadline. "
+    },
+    {
+      "rank": 35,
+      "index": 95,
+      "relevance_score": 5.738759500673041e-05,
+      "document": "Document 95 about tax filing deadline. Document 95 about tax filing deadline. Document 95 about tax filing deadline. Document 95 about tax filing deadline. Document 95 about tax filing deadline. "
+    },
+    {
+      "rank": 36,
+      "index": 47,
+      "relevance_score": 5.5622065701754764e-05,
+      "document": "Document 47 about tax filing deadline. Document 47 about tax filing deadline. Document 47 about tax filing deadline. Document 47 about tax filing deadline. Document 47 about tax filing deadline. Document 47 about tax filing deadline. "
+    },
+    {
+      "rank": 37,
+      "index": 31,
+      "relevance_score": 5.144220995134674e-05,
+      "document": "Document 31 about tax filing deadline. Document 31 about tax filing deadline. Document 31 about tax filing deadline. Document 31 about tax filing deadline. "
+    },
+    {
+      "rank": 38,
+      "index": 39,
+      "relevance_score": 5.0644717703107744e-05,
+      "document": "Document 39 about tax filing deadline. Document 39 about tax filing deadline. Document 39 about tax filing deadline. Document 39 about tax filing deadline. Document 39 about tax filing deadline. "
+    },
+    {
+      "rank": 39,
+      "index": 71,
+      "relevance_score": 5.0644717703107744e-05,
+      "document": "Document 71 about tax filing deadline. Document 71 about tax filing deadline. "
+    },
+    {
+      "rank": 40,
+      "index": 15,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "Document 15 about tax filing deadline. Document 15 about tax filing deadline. "
+    },
+    {
+      "rank": 41,
+      "index": 33,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "Document 33 about python sort list. Document 33 about python sort list. Document 33 about python sort list. Document 33 about python sort list. Document 33 about python sort list. Document 33 about python sort list. "
+    },
+    {
+      "rank": 42,
+      "index": 55,
+      "relevance_score": 4.1335399146191776e-05,
+      "document": "Document 55 about tax filing deadline. Document 55 about tax filing deadline. Document 55 about tax filing deadline. Document 55 about tax filing deadline. Document 55 about tax filing deadline. Document 55 about tax filing deadline. Document 55 about tax filing deadline. "
+    },
+    {
+      "rank": 43,
+      "index": 73,
+      "relevance_score": 4.006369272246957e-05,
+      "document": "Document 73 about python sort list. Document 73 about python sort list. Document 73 about python sort list. Document 73 about python sort list. "
+    },
+    {
+      "rank": 44,
+      "index": 79,
+      "relevance_score": 3.9442587876692414e-05,
+      "document": "Document 79 about tax filing deadline. Document 79 about tax filing deadline. Document 79 about tax filing deadline. "
+    },
+    {
+      "rank": 45,
+      "index": 23,
+      "relevance_score": 3.8229114579735324e-05,
+      "document": "Document 23 about tax filing deadline. Document 23 about tax filing deadline. Document 23 about tax filing deadline. "
+    },
+    {
+      "rank": 46,
+      "index": 38,
+      "relevance_score": 3.8229114579735324e-05,
+      "document": "Document 38 about how engines work. Document 38 about how engines work. Document 38 about how engines work. Document 38 about how engines work. "
+    },
+    {
+      "rank": 47,
+      "index": 41,
+      "relevance_score": 3.70529705833178e-05,
+      "document": "Document 41 about python sort list. Document 41 about python sort list. Document 41 about python sort list. Document 41 about python sort list. Document 41 about python sort list. Document 41 about python sort list. Document 41 about python sort list. "
+    },
+    {
+      "rank": 48,
+      "index": 94,
+      "relevance_score": 3.70529705833178e-05,
+      "document": "Document 94 about how engines work. Document 94 about how engines work. Document 94 about how engines work. Document 94 about how engines work. "
+    },
+    {
+      "rank": 49,
+      "index": 49,
+      "relevance_score": 3.647853736765683e-05,
+      "document": "Document 49 about python sort list. "
+    },
+    {
+      "rank": 50,
+      "index": 97,
+      "relevance_score": 3.647853736765683e-05,
+      "document": "Document 97 about python sort list. Document 97 about python sort list. Document 97 about python sort list. Document 97 about python sort list. Document 97 about python sort list. Document 97 about python sort list. Document 97 about python sort list. "
+    },
+    {
+      "rank": 51,
+      "index": 9,
+      "relevance_score": 3.535625000949949e-05,
+      "document": "Document 9 about python sort list. Document 9 about python sort list. Document 9 about python sort list. "
+    },
+    {
+      "rank": 52,
+      "index": 70,
+      "relevance_score": 3.535625000949949e-05,
+      "document": "Document 70 about how engines work. "
+    },
+    {
+      "rank": 53,
+      "index": 17,
+      "relevance_score": 3.373722574906424e-05,
+      "document": "Document 17 about python sort list. Document 17 about python sort list. Document 17 about python sort list. Document 17 about python sort list. "
+    },
+    {
+      "rank": 54,
+      "index": 25,
+      "relevance_score": 3.321419353596866e-05,
+      "document": "Document 25 about python sort list. Document 25 about python sort list. Document 25 about python sort list. Document 25 about python sort list. Document 25 about python sort list. "
+    },
+    {
+      "rank": 55,
+      "index": 46,
+      "relevance_score": 3.321419353596866e-05,
+      "document": "Document 46 about how engines work. Document 46 about how engines work. Document 46 about how engines work. Document 46 about how engines work. Document 46 about how engines work. "
+    },
+    {
+      "rank": 56,
+      "index": 14,
+      "relevance_score": 3.219233258278109e-05,
+      "document": "Document 14 about how engines work. "
+    },
+    {
+      "rank": 57,
+      "index": 6,
+      "relevance_score": 3.1693256460130215e-05,
+      "document": "Document 6 about how engines work. Document 6 about how engines work. Document 6 about how engines work. Document 6 about how engines work. Document 6 about how engines work. Document 6 about how engines work. Document 6 about how engines work. "
+    },
+    {
+      "rank": 58,
+      "index": 54,
+      "relevance_score": 3.071818719035946e-05,
+      "document": "Document 54 about how engines work. Document 54 about how engines work. Document 54 about how engines work. Document 54 about how engines work. Document 54 about how engines work. Document 54 about how engines work. "
+    },
+    {
+      "rank": 59,
+      "index": 57,
+      "relevance_score": 3.024195939360652e-05,
+      "document": "Document 57 about python sort list. Document 57 about python sort list. "
+    },
+    {
+      "rank": 60,
+      "index": 65,
+      "relevance_score": 2.977311669383198e-05,
+      "document": "Document 65 about python sort list. Document 65 about python sort list. Document 65 about python sort list. "
+    },
+    {
+      "rank": 61,
+      "index": 91,
+      "relevance_score": 2.8409744118107483e-05,
+      "document": "Document 91 about symptoms of flu. "
+    },
+    {
+      "rank": 62,
+      "index": 78,
+      "relevance_score": 2.7969301299890503e-05,
+      "document": "Document 78 about how engines work. Document 78 about how engines work. "
+    },
+    {
+      "rank": 63,
+      "index": 62,
+      "relevance_score": 2.7535690605873242e-05,
+      "document": "Document 62 about how engines work. Document 62 about how engines work. Document 62 about how engines work. Document 62 about how engines work. Document 62 about how engines work. Document 62 about how engines work. Document 62 about how engines work. "
+    },
+    {
+      "rank": 64,
+      "index": 98,
+      "relevance_score": 2.7535690605873242e-05,
+      "document": "Document 98 about how photosynthesis works. "
+    },
+    {
+      "rank": 65,
+      "index": 22,
+      "relevance_score": 2.5466406441410072e-05,
+      "document": "Document 22 about how engines work. Document 22 about how engines work. "
+    },
+    {
+      "rank": 66,
+      "index": 45,
+      "relevance_score": 2.5071596610359848e-05,
+      "document": "Document 45 about bake sourdough bread. Document 45 about bake sourdough bread. Document 45 about bake sourdough bread. Document 45 about bake sourdough bread. "
+    },
+    {
+      "rank": 67,
+      "index": 93,
+      "relevance_score": 2.392351052549202e-05,
+      "document": "Document 93 about bake sourdough bread. Document 93 about bake sourdough bread. Document 93 about bake sourdough bread. "
+    },
+    {
+      "rank": 68,
+      "index": 75,
+      "relevance_score": 2.318747829122003e-05,
+      "document": "Document 75 about symptoms of flu. Document 75 about symptoms of flu. Document 75 about symptoms of flu. Document 75 about symptoms of flu. Document 75 about symptoms of flu. Document 75 about symptoms of flu. "
+    },
+    {
+      "rank": 69,
+      "index": 1,
+      "relevance_score": 2.2827996872365475e-05,
+      "document": "Document 1 about python sort list. Document 1 about python sort list. "
+    },
+    {
+      "rank": 70,
+      "index": 99,
+      "relevance_score": 2.2827996872365475e-05,
+      "document": "Document 99 about symptoms of flu. Document 99 about symptoms of flu. "
+    },
+    {
+      "rank": 71,
+      "index": 77,
+      "relevance_score": 2.2474090656032786e-05,
+      "document": "Document 77 about bake sourdough bread. "
+    },
+    {
+      "rank": 72,
+      "index": 53,
+      "relevance_score": 2.2125668692751788e-05,
+      "document": "Document 53 about bake sourdough bread. Document 53 about bake sourdough bread. Document 53 about bake sourdough bread. Document 53 about bake sourdough bread. Document 53 about bake sourdough bread. "
+    },
+    {
+      "rank": 73,
+      "index": 69,
+      "relevance_score": 2.2125668692751788e-05,
+      "document": "Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. Document 69 about bake sourdough bread. "
+    },
+    {
+      "rank": 74,
+      "index": 67,
+      "relevance_score": 2.1444948288262822e-05,
+      "document": "Document 67 about symptoms of flu. Document 67 about symptoms of flu. Document 67 about symptoms of flu. Document 67 about symptoms of flu. Document 67 about symptoms of flu. "
+    },
+    {
+      "rank": 75,
+      "index": 30,
+      "relevance_score": 2.0785171727766283e-05,
+      "document": "Document 30 about how engines work. Document 30 about how engines work. Document 30 about how engines work. "
+    },
+    {
+      "rank": 76,
+      "index": 37,
+      "relevance_score": 2.0785171727766283e-05,
+      "document": "Document 37 about bake sourdough bread. Document 37 about bake sourdough bread. Document 37 about bake sourdough bread. "
+    },
+    {
+      "rank": 77,
+      "index": 19,
+      "relevance_score": 2.0462934116949327e-05,
+      "document": "Document 19 about symptoms of flu. Document 19 about symptoms of flu. Document 19 about symptoms of flu. Document 19 about symptoms of flu. Document 19 about symptoms of flu. Document 19 about symptoms of flu. "
+    },
+    {
+      "rank": 78,
+      "index": 27,
+      "relevance_score": 2.0462934116949327e-05,
+      "document": "Document 27 about symptoms of flu. Document 27 about symptoms of flu. Document 27 about symptoms of flu. Document 27 about symptoms of flu. Document 27 about symptoms of flu. Document 27 about symptoms of flu. Document 27 about symptoms of flu. "
+    },
+    {
+      "rank": 79,
+      "index": 59,
+      "relevance_score": 2.0462934116949327e-05,
+      "document": "Document 59 about symptoms of flu. Document 59 about symptoms of flu. Document 59 about symptoms of flu. Document 59 about symptoms of flu. "
+    },
+    {
+      "rank": 80,
+      "index": 35,
+      "relevance_score": 1.9833367332466878e-05,
+      "document": "Document 35 about symptoms of flu. "
+    },
+    {
+      "rank": 81,
+      "index": 43,
+      "relevance_score": 1.9833367332466878e-05,
+      "document": "Document 43 about symptoms of flu. Document 43 about symptoms of flu. "
+    },
+    {
+      "rank": 82,
+      "index": 61,
+      "relevance_score": 1.922317096614279e-05,
+      "document": "Document 61 about bake sourdough bread. Document 61 about bake sourdough bread. Document 61 about bake sourdough bread. Document 61 about bake sourdough bread. Document 61 about bake sourdough bread. Document 61 about bake sourdough bread. "
+    },
+    {
+      "rank": 83,
+      "index": 11,
+      "relevance_score": 1.892514956125524e-05,
+      "document": "Document 11 about symptoms of flu. Document 11 about symptoms of flu. Document 11 about symptoms of flu. Document 11 about symptoms of flu. Document 11 about symptoms of flu. "
+    },
+    {
+      "rank": 84,
+      "index": 66,
+      "relevance_score": 1.892514956125524e-05,
+      "document": "Document 66 about how photosynthesis works. Document 66 about how photosynthesis works. Document 66 about how photosynthesis works. Document 66 about how photosynthesis works. "
+    },
+    {
+      "rank": 85,
+      "index": 90,
+      "relevance_score": 1.892514956125524e-05,
+      "document": "Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. Document 90 about how photosynthesis works. "
+    },
+    {
+      "rank": 86,
+      "index": 10,
+      "relevance_score": 1.8631746570463292e-05,
+      "document": "Document 10 about how photosynthesis works. Document 10 about how photosynthesis works. Document 10 about how photosynthesis works. Document 10 about how photosynthesis works. "
+    },
+    {
+      "rank": 87,
+      "index": 3,
+      "relevance_score": 1.8342892872169614e-05,
+      "document": "Document 3 about symptoms of flu. Document 3 about symptoms of flu. Document 3 about symptoms of flu. Document 3 about symptoms of flu. "
+    },
+    {
+      "rank": 88,
+      "index": 34,
+      "relevance_score": 1.805851934477687e-05,
+      "document": "Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. Document 34 about how photosynthesis works. "
+    },
+    {
+      "rank": 89,
+      "index": 13,
+      "relevance_score": 1.7778551409719512e-05,
+      "document": "Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. Document 13 about bake sourdough bread. "
+    },
+    {
+      "rank": 90,
+      "index": 74,
+      "relevance_score": 1.750292540236842e-05,
+      "document": "Document 74 about how photosynthesis works. Document 74 about how photosynthesis works. Document 74 about how photosynthesis works. Document 74 about how photosynthesis works. Document 74 about how photosynthesis works. "
+    },
+    {
+      "rank": 91,
+      "index": 21,
+      "relevance_score": 1.6964426322374493e-05,
+      "document": "Document 21 about bake sourdough bread. "
+    },
+    {
+      "rank": 92,
+      "index": 58,
+      "relevance_score": 1.67014204635052e-05,
+      "document": "Document 58 about how photosynthesis works. Document 58 about how photosynthesis works. Document 58 about how photosynthesis works. "
+    },
+    {
+      "rank": 93,
+      "index": 5,
+      "relevance_score": 1.6442494597868063e-05,
+      "document": "Document 5 about bake sourdough bread. Document 5 about bake sourdough bread. Document 5 about bake sourdough bread. Document 5 about bake sourdough bread. Document 5 about bake sourdough bread. Document 5 about bake sourdough bread. "
+    },
+    {
+      "rank": 94,
+      "index": 18,
+      "relevance_score": 1.5446310499100946e-05,
+      "document": "Document 18 about how photosynthesis works. Document 18 about how photosynthesis works. Document 18 about how photosynthesis works. Document 18 about how photosynthesis works. Document 18 about how photosynthesis works. "
+    },
+    {
+      "rank": 95,
+      "index": 42,
+      "relevance_score": 1.497108405601466e-05,
+      "document": "Document 42 about how photosynthesis works. "
+    },
+    {
+      "rank": 96,
+      "index": 26,
+      "relevance_score": 1.4285517863754649e-05,
+      "document": "Document 26 about how photosynthesis works. Document 26 about how photosynthesis works. Document 26 about how photosynthesis works. Document 26 about how photosynthesis works. Document 26 about how photosynthesis works. Document 26 about how photosynthesis works. "
+    },
+    {
+      "rank": 97,
+      "index": 29,
+      "relevance_score": 1.4064044080441818e-05,
+      "document": "Document 29 about bake sourdough bread. Document 29 about bake sourdough bread. "
+    },
+    {
+      "rank": 98,
+      "index": 51,
+      "relevance_score": 1.3846004549122881e-05,
+      "document": "Document 51 about symptoms of flu. Document 51 about symptoms of flu. Document 51 about symptoms of flu. "
+    },
+    {
+      "rank": 99,
+      "index": 50,
+      "relevance_score": 1.202963903779164e-05,
+      "document": "Document 50 about how photosynthesis works. Document 50 about how photosynthesis works. "
+    },
+    {
+      "rank": 100,
+      "index": 2,
+      "relevance_score": 9.972941370506305e-06,
+      "document": "Document 2 about how photosynthesis works. Document 2 about how photosynthesis works. Document 2 about how photosynthesis works. "
+    }
+  ]
+}

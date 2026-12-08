@@ -1,0 +1,103 @@
+RERANKER SERVER - TEST COMMANDS
+================================
+Terminal 1: server running (python app.py, wait for MODEL_READY)
+Terminal 2: run everything below
+
+SETUP (terminal 2)
+------------------
+cd ~/workspace/Re-ranker/Re_ranker_hosting
+source re_rank_host/bin/activate
+curl -s http://localhost:8000/ready
+
+
+A. BASIC CORRECTNESS
+--------------------
+# 1  expect: status codes {200: 1}
+python load_test.py --users 1 --docs 1 --words 20
+
+# 2  expect: {200: 1}
+python load_test.py --users 1 --docs 100 --words 100
+
+# 3  expect: {200: 1}   (max documents per request)
+python load_test.py --users 1 --docs 500 --words 100
+
+
+B. CONCURRENCY AND CORRECT MAPPING
+----------------------------------
+# 4  expect: {200: 3} and MAPPING OK   (3 users = MAX_ACTIVE_REQUESTS)
+python load_test.py --users 3 --docs 50 --words 200
+
+# 5  expect: {200: 10} and MAPPING OK
+python load_test.py --users 10 --docs 100 --words 200
+
+# 6  expect: {200: 20} and MAPPING OK  (up to 20 may wait in the queue)
+python load_test.py --users 20 --docs 100 --words 200
+
+
+C. OVERLOAD
+-----------
+# 7  expect: mix of 200 and 429, no crash
+python load_test.py --users 40 --docs 100 --words 200 --no-check
+curl -s http://localhost:8000/ready          # must still say ready: true
+
+# 8  expect: some 429 (10 x 500 = 5000 docs > MAX_PENDING_PAIRS 2000)
+python load_test.py --users 10 --docs 500 --words 100 --no-check
+curl -s http://localhost:8000/ready
+
+
+D. TOKEN LIMITS AND MEMORY SAFETY
+---------------------------------
+# 9  expect: {200: 3}
+python load_test.py --users 3 --docs 50 --words 1000
+
+# 10 expect: {200: 3} and "truncated items reported" above 0
+python load_test.py --users 3 --docs 50 --words 3000
+
+# 11 heaviest case. expect: 200s (maybe some 429). Run nvidia-smi in a third
+#    terminal at the same time, and afterwards look for passes>1 in the log:
+#    grep "STEP" runs/*/logs/activity.log | tail -20
+python load_test.py --users 3 --docs 500 --words 1100 --no-check
+
+# 12 expect: 413 (about 70,000 characters, over the 50,000 limit)
+python load_test.py --users 1 --docs 5 --words 10000 --no-check
+
+
+E. PRELIMINARY EVALUATION (spec 1.5)
+------------------------------------
+python load_test.py --users 1 --docs 100 --words 200
+python load_test.py --users 1 --docs 250 --words 200
+python load_test.py --users 1 --docs 500 --words 200
+python load_test.py --users 2 --docs 100 --words 200
+python load_test.py --users 5 --docs 100 --words 200
+
+
+F. INPUT VALIDATION
+-------------------
+python validation_test.py
+
+
+G. FAKE-MODEL FAILURE PATHS (timeouts, OOM, fatal error)
+--------------------------------------------------------
+# stop the real server first (Ctrl+C in terminal 1), then:
+RERANKER_FAKE=1 python smoke_test.py --fake
+
+
+H. CHECK RESULTS AFTER THE TESTS
+--------------------------------
+# live counters and queue
+curl -s http://localhost:8000/status | python -m json.tool
+
+# health
+curl -s http://localhost:8000/health
+
+# status codes seen by the server
+grep -E "REJECTED|DONE" runs/*/logs/activity.log | tail -40
+
+# batching: several requests per STEP
+grep "STEP" runs/*/logs/activity.log | tail -20
+
+# status code counts from metrics
+python -c "import pandas as pd,glob; f=sorted(glob.glob('runs/*/metrics/metrics.jsonl'))[-1]; d=pd.read_json(f,lines=True); print(d[d.type=='request'].groupby(['status','http']).size())"
+
+# GPU memory (run in a separate terminal during tests)
+watch -n 1 nvidia-smi

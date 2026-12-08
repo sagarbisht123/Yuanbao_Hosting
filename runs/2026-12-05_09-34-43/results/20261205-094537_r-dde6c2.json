@@ -1,0 +1,23 @@
+{
+  "request_id": "r-dde6c2",
+  "created_at": "2026-12-05T09:45:37",
+  "query": "What is the capital of China?",
+  "prompt_name": null,
+  "n_documents": 2,
+  "top_n": null,
+  "truncated": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "index": 0,
+      "relevance_score": 0.9941800832748413,
+      "document": "Beijing is the capital of China."
+    },
+    {
+      "rank": 2,
+      "index": 1,
+      "relevance_score": 0.011687257327139378,
+      "document": "Shanghai is a financial center."
+    }
+  ]
+}
