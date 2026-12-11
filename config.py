@@ -6,14 +6,13 @@ number; if you want to tune behaviour, this is the only file you edit.
 
 Values marked (TUNE) are STARTING GUESSES. They must be checked against your
 real GPU: run the server, read the "MODEL_READY" line in activity.log (it shows
-GPU memory after the worst-case warm-up step) and adjust.
 """
 import os
 
 # ----------------------------------------------------------------------------
 # Model
 # ----------------------------------------------------------------------------
-MODEL_NAME = "Yuanbao-Search/Yuanbao-Reranker-0.6B"
+MODEL_NAME = "Yuanbao-Search/Yuanbao-Reranker-8B"
 
 # True  -> load full weights and quantise to 4-bit (bitsandbytes NF4) while loading.
 # False -> load as-is in FP16 (use this if the repo already ships quantised weights
@@ -27,42 +26,39 @@ QUANTIZE_4BIT_ON_LOAD = True
 #   MAX_ACTIVE_REQUESTS (C) requests, so one step scores up to C*b documents
 #   belonging to C different queries.
 # ----------------------------------------------------------------------------
-BATCH_SIZE = 8                 # b  (TUNE)
-MAX_ACTIVE_REQUESTS = 3        # C  (TUNE)
+BATCH_SIZE = 32                 # b  (TUNE)
+MAX_ACTIVE_REQUESTS = 1        # C  (TUNE)
 
 # ----------------------------------------------------------------------------
 # Token limits (these protect GPU memory)
 # ----------------------------------------------------------------------------
-MAX_QUERY_TOKENS = 100          # longer queries are truncated (and logged)
-MAX_DOC_TOKENS = 1500           # longer documents are truncated (and logged)
+MAX_QUERY_TOKENS = 2500          # longer queries are truncated (and logged)
+MAX_DOC_TOKENS = 2500           # longer documents are truncated (and logged)
 PROMPT_OVERHEAD_TOKENS = 48    # estimate of instruction/template tokens the model adds
-# Hard per-pair cap handed to the library as a last-resort safety net.
 MAX_TOKENS_PER_PAIR = MAX_QUERY_TOKENS + MAX_DOC_TOKENS + PROMPT_OVERHEAD_TOKENS  # = 512
 
-# Max "padded tokens" in one forward pass = (pairs in the pass) x (longest pair).
-# A step that would exceed this is split into several smaller forward passes.
-# (TUNE) with the defaults, a full step of C*b = 24 pairs x 512 tokens = 12288 fits exactly.
-MAX_BATCH_TOKENS = 12288
+
+MAX_BATCH_TOKENS = MAX_TOKENS_PER_PAIR*BATCH_SIZE*MAX_ACTIVE_REQUESTS
 
 # ----------------------------------------------------------------------------
 # Input limits (reject, 413 / 422)
 # ----------------------------------------------------------------------------
 MAX_DOCS_PER_REQUEST = 500
-MAX_QUERY_CHARS = 2_000
+MAX_QUERY_CHARS = 6_000
 MAX_DOC_CHARS = 50_000         # above this we refuse before even tokenising
 
 # ----------------------------------------------------------------------------
 # Queue / overload (reject with 429 + Retry-After)
 # ----------------------------------------------------------------------------
-MAX_QUEUE_SIZE = 20            # requests allowed to WAIT for a GPU slot
-MAX_PENDING_PAIRS = 2_000      # total documents allowed to wait (a 500-doc request is heavier than a 2-doc one)
+MAX_QUEUE_SIZE = 500            # requests allowed to WAIT for a GPU slot
+MAX_PENDING_PAIRS = 50_000      # total documents allowed to wait (a 500-doc request is heavier than a 2-doc one)
 RETRY_AFTER_S = 5
 
 # ----------------------------------------------------------------------------
 # Timeouts (seconds)
 # ----------------------------------------------------------------------------
-QUEUE_WAIT_TIMEOUT_S = 60      # max time waiting for a free slot        -> 503
-REQUEST_TIMEOUT_S = 180        # max total time since the request arrived -> 504   (TUNE from measured step time)
+QUEUE_WAIT_TIMEOUT_S = 3_600      # max time waiting for a free slot        -> 503
+REQUEST_TIMEOUT_S = 3_600        # max total time since the request arrived -> 504   (TUNE from measured step time)
 STEP_WATCHDOG_S = 60           # a single GPU step slower than this marks the server not-ready
 STARTUP_TIMEOUT_S = 1_800      # model load / warm-up limit; first run downloads the weights
 SHUTDOWN_DRAIN_S = 10          # on shutdown, wait this long for active requests
